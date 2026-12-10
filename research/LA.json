@@ -1,0 +1,481 @@
+{
+  "country_code": "LA",
+  "country_name_vi": "Lào",
+  "country_name_en": "Lao People's Democratic Republic",
+  "accessed_at": "2026-12-09",
+  "sources": [
+    {
+      "source_id": "LA-01",
+      "pillar": "nen_tang",
+      "official_title": "ກົດໝາຍວ່າດ້ວຍ ສາທາລະນະສຸກ ສະບັບເລກທີ 38/ສພຊ, ລົງວັນທີ 17 ກໍລະກົດ 2023 (Law on Health No. 38/NA)",
+      "original_language": "lo",
+      "title_vi": "Luật Y tế (Luật Sức khỏe cộng đồng) số 38/QH ngày 17/07/2023",
+      "instrument_type": "Luật",
+      "instrument_number": "38/NA (38/ສພຊ)",
+      "issuing_authority": "Quốc hội CHDCND Lào (thông qua bằng Nghị quyết 88/QH ngày 17/07/2023); Chủ tịch nước công bố bằng Sắc lệnh 094/CTN ngày 30/08/2023",
+      "issued_date": "2023-07-17",
+      "publication_date": "2023-08-30",
+      "effective_date": "2023-09-25",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2023-07-17",
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Điều 1, 6, 19, 29, 30, 31, 32, 46, 59, 60",
+      "original_excerpt": "ລັດ ຈັດບູລິມະສິດ ແລະ ເພີ່ມອັດຕາສ່ວນລາຍຈ່າຍງົບປະມານແຫ່ງລັດ ເກົ້າສ່ວນຮ້ອຍ ຂຶ້ນໄປ ໃຫ້ແກ່ ການບໍລິການສາທາລະນະສຸກ ແລະ ການສະໜັບສະໜູນການບໍລິການສາທາລະນະສຸກ.",
+      "summary_vi": "Luật khung của ngành y tế (60 điều): nguyên tắc quản lý ngành, quyền và nghĩa vụ công dân về y tế, dịch vụ y tế và dịch vụ hỗ trợ (bảo hiểm y tế, kinh tế y tế…), đầu tư và nguồn tài chính y tế (ngân sách ≥9%), cơ quan quản lý ngành.",
+      "source_type": "P1",
+      "official_url": "https://www.laotradeportal.gov.la/en-gb/site/display/2769",
+      "supporting_url": "http://www.laotradeportal.gov.la/upload/files/legal_lo_la_20240108025632.pdf",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc bản scan tiếng Lào có Sắc lệnh công bố 094/CTN, Nghị quyết QH 88/QH và điều khoản hiệu lực (Điều 60). Công báo Lào không truy cập được nên chưa kiểm tra sửa đổi sau đó.",
+      "translation_note_vi": "Trích dẫn tiếng Lào được chép lại từ ảnh scan (có thể sai chính tả nhỏ); diễn giải tiếng Việt là bản dịch tham khảo. Tên 'Law on Health' là tên tiếng Anh do Lao Trade Portal dùng.",
+      "unresolved_issues": "Văn bản không nêu luật này thay thế luật nào (Điều 60 chỉ quy định hiệu lực). Không kiểm tra được Công báo Lào (laoofficialgazette.gov.la bị ngắt kết nối)."
+    },
+    {
+      "source_id": "LA-02",
+      "pillar": "bhyt",
+      "official_title": "ກົດໝາຍວ່າດ້ວຍການປະກັນສຸຂະພາບ ເລກທີ 60/ສພຊ, ລົງວັນທີ 13 ທັນວາ 2018 (Law on Health Insurance No. 60/NA)",
+      "original_language": "lo",
+      "title_vi": "Luật Bảo hiểm y tế số 60/QH ngày 13/12/2018",
+      "instrument_type": "Luật",
+      "instrument_number": "60/NA (60/ສພຊ)",
+      "issuing_authority": "Quốc hội CHDCND Lào (Nghị quyết 114/QH ngày 13/12/2018); Chủ tịch nước công bố bằng Sắc lệnh 149/CTN ngày 25/01/2019",
+      "issued_date": "2018-12-13",
+      "publication_date": "2019-01-25",
+      "effective_date": null,
+      "legal_status": "đang hiệu lực",
+      "version_date": "2018-12-13",
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Điều 2, 3, 6, 9, 10, 13, 20, 22, 24, 29, 32, 33, 35, 36, 39, 44, 53, 63, 79",
+      "original_excerpt": "ການປະກັນສຸຂະພາບ ມີ ລະບົບ ດັ່ງນີ້: 1. ການປະກັນສຸຂະພາບພາກປະຊາຊົນ; 2. ການປະກັນສຸຂະພາບໃນລະບົບປະກັນສັງຄົມ; 3. ການປະກັນສຸຂະພາບໃນລະບົບປະກັນໄພ.",
+      "summary_vi": "Luật BHYT (79 điều): ba hệ thống BHYT (BHYT nhân dân, BHYT trong BHXH, BHYT trong bảo hiểm thương mại); Quỹ BHYT quốc gia và nguồn thu; quyền lợi y tế, tuyến dịch vụ, hợp đồng dịch vụ với cơ sở khám chữa bệnh; cơ chế quản lý quỹ và Văn phòng BHYT quốc gia thuộc Bộ Y tế.",
+      "source_type": "P1",
+      "official_url": "https://nhib-laos.gov.la/legislature/law.php",
+      "supporting_url": "https://data.opendevelopmentmekong.net/dataset/ed40183c-566d-49ba-b35a-010e3bd9cf8f/resource/0bf654a4-3e18-4f02-b57a-d79d2f596817/download/602019.pdf",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc toàn bộ bản scan tiếng Lào (26 trang, gồm Sắc lệnh 149/CTN và Nghị quyết 114/QH) – bản sao của tệp Công báo Lào (60ສພຊ2019.pdf) do Open Development Mekong lưu; trang văn bản của NHIB (đọc qua công cụ Exa) chỉ liệt kê Luật 60/QH (2018), không có bản sửa đổi.",
+      "translation_note_vi": "Bản tiếng Anh trên NHIB là bản dịch, không truy cập được; không dùng. Trích dẫn tiếng Lào chép từ ảnh scan; diễn giải tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": "Ngày hiệu lực: Điều 79 quy định hiệu lực từ ngày Chủ tịch nước công bố và sau 15 ngày đăng Công báo – ngày đăng Công báo chưa xác minh (OD Mekong ghi 25/01/2019, chỉ là ngày Sắc lệnh). Tỷ lệ phân bổ từ quỹ BHXH tại Điều 38 đọc từ scan và từ OCR không thống nhất – không sử dụng. Tài liệu ILO 2025 (chỉ là đầu mối) nhắc tới dự thảo Luật BHYT mới – chưa tìm thấy văn bản sửa đổi đã thông qua."
+    },
+    {
+      "source_id": "LA-03",
+      "pillar": "kcb",
+      "official_title": "ກົດໝາຍວ່າດ້ວຍການປິ່ນປົວ (ສະບັບປັບປຸງ) ເລກທີ 48/ສພຊ, ລົງວັນທີ 20 ພະຈິກ 2023 (Law on Health Care, amended, No. 48/NA)",
+      "original_language": "lo",
+      "title_vi": "Luật Khám chữa bệnh (sửa đổi) số 48/QH ngày 20/11/2023",
+      "instrument_type": "Luật",
+      "instrument_number": "48/NA (48/ສພຊ)",
+      "issuing_authority": "Quốc hội CHDCND Lào (Nghị quyết 106/QH ngày 20/11/2023); Chủ tịch nước công bố bằng Sắc lệnh 006/CTN ngày 05/01/2024",
+      "issued_date": "2023-11-20",
+      "publication_date": "2024-01-05",
+      "effective_date": "2024-01-09",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2023-11-20",
+      "amendments": [],
+      "repeals_or_replacements": ["Thay thế Luật Khám chữa bệnh số 58/QH ngày 24/12/2014 (Điều 72)"],
+      "relevant_court_decisions": [],
+      "article_reference": "Điều 1, 9, 10, 15, 16, 17, 23, 24, 45, 46, 47, 52, 53, 54, 59, 72",
+      "original_excerpt": "ການບໍລິການປິ່ນປົວຂອງເອກະຊົນ ແມ່ນ ການຈັດຕັ້ງປະຕິບັດການປິ່ນປົວ ຢູ່ສະຖານທີ່ບໍລິການປິ່ນປົວຂອງເອກະຊົນ ທີ່ໄດ້ຮັບອະນຸຍາດຈາກກະຊວງສາທາລະນະສຸກ.",
+      "summary_vi": "Điều chỉnh hoạt động khám chữa bệnh: hệ thống dịch vụ công/tư/công-tư, bốn tuyến dịch vụ công và chuyển tuyến, loại hình và cấp phép cơ sở tư (bệnh viện, trung tâm, phòng khám), điều kiện và giấy phép người hành nghề, tài chính khám chữa bệnh, cơ quan quản lý.",
+      "source_type": "P1",
+      "official_url": "https://na.gov.la/wp-content/uploads/2021/11/5.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%9B%E0%BA%B4%E0%BB%88%E0%BA%99%E0%BA%9B%E0%BA%BB%E0%BA%A7-2023.pdf",
+      "supporting_url": "https://hpc.gov.la/la/legislations",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã tải và đọc bản PDF gốc do Quốc hội Lào công bố (21 trang: Sắc lệnh 006/CTN, Nghị quyết 106/QH, toàn văn, Điều 72 về hiệu lực và thay thế); danh mục văn bản của Hội đồng Quản lý nghề y tế (HPC) xác nhận số 48/QH. Chưa kiểm tra Công báo về sửa đổi sau 2024.",
+      "translation_note_vi": "Tên tiếng Anh 'Revised Law on Health Care' theo WHO; diễn giải tiếng Việt là bản dịch tham khảo. Một số điều (45–47, 52) được đọc qua bản OCR của legal.org.la và đối chiếu với ảnh trang PDF gốc.",
+      "unresolved_issues": "Điều 20 (dịch vụ công kết hợp tư) và các điều về quyền người bệnh chưa đọc chi tiết."
+    },
+    {
+      "source_id": "LA-04",
+      "pillar": "benh_man_tinh",
+      "official_title": "ກົດໝາຍວ່າດ້ວຍການຮັກສາສຸຂະພາບຂັ້ນຕົ້ນ ເລກທີ 49/ສພຊ, ລົງວັນທີ 20 ພະຈິກ 2023 (Law on Primary Health Care No. 49/NA)",
+      "original_language": "lo",
+      "title_vi": "Luật Chăm sóc sức khỏe ban đầu số 49/QH ngày 20/11/2023",
+      "instrument_type": "Luật",
+      "instrument_number": "49/NA (49/ສພຊ)",
+      "issuing_authority": "Quốc hội CHDCND Lào (Nghị quyết 107/QH ngày 20/11/2023); Chủ tịch nước công bố bằng Sắc lệnh 007/CTN ngày 05/01/2024",
+      "issued_date": "2023-11-20",
+      "publication_date": "2024-01-05",
+      "effective_date": "2024-02-04",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2023-11-20",
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Điều 1, 2, 3, 33, 40, 44, 55, 78",
+      "original_excerpt": "ການຮັກສາສຸຂະພາບຂັ້ນຕົ້ນ ແມ່ນ ການ ເບິ່ງແຍງ, ດູແລ ແລະ ຮັກສາ ສຸຂະພາບຂັ້ນພື້ນຖານຂອງ ປະຊາຊົນ ຊຶ່ງດຳເນີນໂດຍປະຊາຊົນ ຢ່າງຖືກຕ້ອງ ຕາມຫຼັກການສຸຂານາໄມ...",
+      "summary_vi": "Luật mới về chăm sóc sức khỏe ban đầu: tình nguyện viên y tế thôn bản, làng y tế kiểu mẫu, dịch vụ lồng ghép tại cộng đồng, các cấu phần CSSKBĐ (gồm phòng bệnh không lây nhiễm, khám chữa bệnh ban đầu và chuyển tuyến, thuốc thiết yếu), hệ thống ủy ban CSSKBĐ các cấp.",
+      "source_type": "P1",
+      "official_url": "https://na.gov.la/wp-content/uploads/2021/11/43.-%E0%BA%81%E0%BA%BB%E0%BA%94%E0%BB%9D%E0%BA%B2%E0%BA%8D%E0%BA%A7%E0%BB%88%E0%BA%B2%E0%BA%94%E0%BB%89%E0%BA%A7%E0%BA%8D%E0%BA%81%E0%BA%B2%E0%BA%99%E0%BA%AE%E0%BA%B1%E0%BA%81%E0%BA%AA%E0%BA%B2%E0%BA%AA%E0%BA%B8%E0%BA%82%E0%BA%B0%E0%BA%9E%E0%BA%B2%E0%BA%9A%E0%BA%82%E0%BA%B1%E0%BB%89%E0%BA%99%E0%BA%95%E0%BA%BB%E0%BB%89%E0%BA%99-2023.pdf",
+      "supporting_url": null,
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã tải bản PDF gốc của Quốc hội (29 trang) và đọc trang Sắc lệnh 007/CTN, trang đầu luật (số 49/QH) và Điều 78 về hiệu lực; Điều 33, 44, 55 đọc qua OCR (legal.org.la) của chính PDF này, Điều 40 đối chiếu trực tiếp ảnh trang. Chưa kiểm tra sửa đổi.",
+      "translation_note_vi": "Tên tiếng Anh 'Law on Primary Health Care' theo WHO; diễn giải tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": "Điều 33 và 44 mới đối chiếu qua bản OCR, chưa đối chiếu từng chữ với ảnh trang gốc."
+    },
+    {
+      "source_id": "LA-05",
+      "pillar": "nen_tang",
+      "official_title": "Lao PDR introduces new laws to safeguard health (WHO Lao PDR news, 15 October 2024)",
+      "original_language": "en",
+      "title_vi": "Tin WHO: Lào giới thiệu các luật mới bảo vệ sức khỏe (15/10/2024)",
+      "instrument_type": "Nguồn quốc tế/thứ cấp",
+      "instrument_number": null,
+      "issuing_authority": "Văn phòng WHO tại Lào",
+      "issued_date": "2024-10-15",
+      "publication_date": "2024-10-15",
+      "effective_date": null,
+      "legal_status": "chưa xác minh",
+      "version_date": null,
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": null,
+      "original_excerpt": "Sets essential guidelines to regulate the growing private healthcare sector.",
+      "summary_vi": "Tin bổ trợ: giới thiệu Luật Y tế (7/2023), Luật CSSKBĐ và Luật Khám chữa bệnh sửa đổi (11/2023); chỉ nêu tháng thông qua, không nêu số hiệu – chỉ dùng làm đầu mối.",
+      "source_type": "P3",
+      "official_url": "https://www.who.int/laos/news/detail/15-10-2024-lao-pdr-introduces-new-laws-to-safeguard-health",
+      "supporting_url": null,
+      "accessed_at": "2026-12-09",
+      "verification_grade": "C",
+      "grade_reason_vi": "Nguồn tổ chức quốc tế, không phải văn bản pháp luật; nội dung đã được đối chiếu với LA-01, LA-03, LA-04.",
+      "translation_note_vi": null,
+      "unresolved_issues": null
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "LA-C01",
+      "pillar": "nen_tang",
+      "text_vi": "Luật Y tế số 38/QH (17/7/2023) quy định nguyên tắc, chế độ, biện pháp quản lý ngành y tế; có hiệu lực từ 25/9/2023.",
+      "citation": "[LA-01, Điều 1, Điều 60]",
+      "source_ids": ["LA-01"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "LA-C02",
+      "pillar": "nen_tang",
+      "text_vi": "Mọi công dân, không phân biệt giới, tuổi, dân tộc, tôn giáo hay địa vị kinh tế – xã hội, có quyền được nhận dịch vụ y tế và nghĩa vụ đóng góp phát triển ngành.",
+      "citation": "[LA-01, Điều 6]",
+      "source_ids": ["LA-01"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Diễn giải từ văn bản tiếng Lào (bản dịch tham khảo)."
+    },
+    {
+      "claim_id": "LA-C03",
+      "pillar": "nen_tang",
+      "text_vi": "Nhà nước ưu tiên và nâng tỷ lệ chi ngân sách nhà nước cho dịch vụ y tế và hỗ trợ dịch vụ y tế lên từ 9% trở lên.",
+      "citation": "[LA-01, Điều 31]",
+      "source_ids": ["LA-01"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Là cam kết phân bổ ngân sách theo luật; mức thực chi chưa xác minh."
+    },
+    {
+      "claim_id": "LA-C04",
+      "pillar": "nen_tang",
+      "text_vi": "Nguồn vốn ngành y tế: ngân sách nhà nước; Quỹ BHYT quốc gia, Quỹ kiểm soát thuốc lá và quỹ liên quan; thu kỹ thuật; viện trợ trong và ngoài nước; thu hợp pháp khác.",
+      "citation": "[LA-01, Điều 30]",
+      "source_ids": ["LA-01"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "LA-C05",
+      "pillar": "nen_tang",
+      "text_vi": "Chính phủ quản lý ngành y tế tập trung, thống nhất; Bộ Y tế chịu trách nhiệm trực tiếp, cùng Sở Y tế tỉnh và Phòng Y tế huyện.",
+      "citation": "[LA-01, Điều 46]",
+      "source_ids": ["LA-01"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "LA-C06",
+      "pillar": "kcb",
+      "text_vi": "Hệ thống khám chữa bệnh gồm dịch vụ nhà nước, tư nhân và công – tư kết hợp; dịch vụ nhà nước chia bốn tuyến: ban đầu, trung gian, cao, cao nhất.",
+      "citation": "[LA-03, Điều 9, Điều 10]",
+      "source_ids": ["LA-03"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "LA-C07",
+      "pillar": "kcb",
+      "text_vi": "Người bệnh được điều trị từ tuyến ban đầu và chuyển dần lên tuyến trên theo mức độ bệnh; trường hợp cấp cứu hoặc bệnh nặng có thể vào thẳng tuyến trên.",
+      "citation": "[LA-03, Điều 15]",
+      "source_ids": ["LA-03"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "LA-C08",
+      "pillar": "kcb",
+      "text_vi": "Dịch vụ khám chữa bệnh tư nhân chỉ được thực hiện tại cơ sở được Bộ Y tế cấp phép: bệnh viện tư, trung tâm/khám chữa bệnh tư, phòng khám tư.",
+      "citation": "[LA-03, Điều 16]",
+      "source_ids": ["LA-03"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "LA-C09",
+      "pillar": "kcb",
+      "text_vi": "Kinh doanh khám chữa bệnh phải đăng ký doanh nghiệp rồi xin phép Bộ Y tế; Bộ xem xét cấp phép trong 30 ngày kể từ khi nhận đủ hồ sơ hợp lệ.",
+      "citation": "[LA-03, Điều 45, Điều 47]",
+      "source_ids": ["LA-03"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Đọc qua OCR của PDF gốc Quốc hội, đã đối chiếu một phần với ảnh trang."
+    },
+    {
+      "claim_id": "LA-C10",
+      "pillar": "kcb",
+      "text_vi": "Người hành nghề khám chữa bệnh phải có giấy phép do Hội đồng Quản lý nghề y tế cấp, được ghi vào cơ sở dữ liệu và đã qua kỳ thi quốc gia.",
+      "citation": "[LA-03, Điều 23, Điều 24]",
+      "source_ids": ["LA-03"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "LA-C11",
+      "pillar": "kcb",
+      "text_vi": "Cơ sở tư tự định giá dịch vụ nhưng phải thông báo giá cho người bệnh trước khi điều trị; người không có BHYT tự chi trả chi phí khám chữa bệnh.",
+      "citation": "[LA-03, Điều 53, Điều 54]; [LA-01, Điều 32]",
+      "source_ids": ["LA-03", "LA-01"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "LA-C12",
+      "pillar": "bhyt",
+      "text_vi": "Luật BHYT 60/QH quy định ba hệ thống: BHYT nhân dân, BHYT trong hệ thống BHXH và BHYT trong hệ thống bảo hiểm thương mại (tự nguyện).",
+      "citation": "[LA-02, Điều 9, Điều 10–12]",
+      "source_ids": ["LA-02"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "LA-C13",
+      "pillar": "bhyt",
+      "text_vi": "BHYT nhân dân dành cho công dân Lào không là thành viên Cơ quan BHXH quốc gia; người nghèo được miễn đóng góp nhưng vẫn hưởng quyền lợi.",
+      "citation": "[LA-02, Điều 10]",
+      "source_ids": ["LA-02"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "LA-C14",
+      "pillar": "bhyt",
+      "text_vi": "Quỹ BHYT quốc gia thu từ: đóng góp của Chính phủ, của thành viên BHXH quốc gia, của công dân không thuộc BHXH và các nguồn hợp pháp khác.",
+      "citation": "[LA-02, Điều 35, Điều 36]",
+      "source_ids": ["LA-02"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "LA-C15",
+      "pillar": "bhyt",
+      "text_vi": "Công dân không thuộc BHXH đóng trước theo mức phí vào Quỹ hoặc đóng góp tại thời điểm sử dụng dịch vụ ở cơ sở khám chữa bệnh, theo quy định.",
+      "citation": "[LA-02, Điều 39]",
+      "source_ids": ["LA-02"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Luật nêu nguyên tắc đóng tại điểm dịch vụ; mức đồng chi trả cụ thể do văn bản dưới luật quy định – chưa xác minh."
+    },
+    {
+      "claim_id": "LA-C16",
+      "pillar": "bhyt",
+      "text_vi": "Ốm thông thường: thành viên BHYT khám ngoại trú tại cơ sở có hợp đồng, vượt khả năng thì chuyển tuyến trên; cấp cứu hoặc cần nằm viện được dùng cơ sở bất kỳ.",
+      "citation": "[LA-02, Điều 20]",
+      "source_ids": ["LA-02"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "LA-C17",
+      "pillar": "bhyt",
+      "text_vi": "Văn phòng BHYT ký hợp đồng dịch vụ với cơ sở khám chữa bệnh; cơ sở báo cáo trước ngày 15 tháng sau và được thanh toán trong 10 ngày làm việc.",
+      "citation": "[LA-02, Điều 24, Điều 32, Điều 33]",
+      "source_ids": ["LA-02"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Luật không nêu phương thức thanh toán (định suất/theo ca…); điều kiện cơ sở tư tham gia chưa xác minh."
+    },
+    {
+      "claim_id": "LA-C18",
+      "pillar": "bhyt",
+      "text_vi": "Văn phòng BHYT quốc gia là tổ chức thuộc cơ cấu Bộ Y tế, làm thư ký cho Bộ và Ủy ban quản lý Quỹ BHYT trung ương (do Thủ tướng bổ nhiệm).",
+      "citation": "[LA-02, Điều 44, Điều 45, Điều 53]",
+      "source_ids": ["LA-02"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "LA-C19",
+      "pillar": "benh_man_tinh",
+      "text_vi": "Luật CSSKBĐ 49/QH (hiệu lực 4/2/2024) đưa phòng bệnh không lây nhiễm, khám chữa bệnh ban đầu và chuyển tuyến, thuốc thiết yếu vào cấu phần CSSKBĐ.",
+      "citation": "[LA-04, Điều 33, Điều 78]",
+      "source_ids": ["LA-04"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Điều 33 đối chiếu qua OCR của PDF gốc; không phải quy định riêng về quản lý bệnh mạn tính."
+    },
+    {
+      "claim_id": "LA-C20",
+      "pillar": "benh_man_tinh",
+      "text_vi": "Khám chữa bệnh ban đầu gồm điều trị bệnh nhẹ, sơ cứu, tư vấn, chăm sóc liên tục và chuyển người bệnh lên cơ sở phù hợp.",
+      "citation": "[LA-04, Điều 44]",
+      "source_ids": ["LA-04"],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Đối chiếu qua OCR của PDF gốc."
+    }
+  ],
+  "profile": {
+    "nen_tang": {
+      "headline_vi": "Luật Y tế số 38/QH (2023)",
+      "scope_vi": "Luật khung quản lý toàn ngành y tế: nguyên tắc, quyền và nghĩa vụ công dân, dịch vụ y tế và dịch vụ hỗ trợ (BHYT, kinh tế y tế…), đầu tư và nguồn tài chính (cam kết ngân sách ≥9%), cơ quan quản lý.",
+      "authority_vi": "Chính phủ quản lý tập trung; Bộ Y tế chịu trách nhiệm trực tiếp, Sở Y tế tỉnh/Thủ đô, Phòng Y tế huyện.",
+      "version_vi": "Thông qua 17/7/2023, công bố bằng Sắc lệnh 094/CTN (30/8/2023), hiệu lực 25/9/2023; chưa tìm thấy sửa đổi trong phạm vi rà soát.",
+      "source_ids": ["LA-01", "LA-05"],
+      "claim_ids": ["LA-C01", "LA-C02", "LA-C03", "LA-C04", "LA-C05"]
+    },
+    "kcb": {
+      "headline_vi": "Luật Khám chữa bệnh (sửa đổi) số 48/QH (2023)",
+      "regulators_vi": "Bộ Y tế (cấp phép cơ sở tư, quản lý ngành); Hội đồng Quản lý nghề y tế (cấp giấy phép hành nghề).",
+      "facility_licensing_vi": "Cơ sở tư (bệnh viện 3 quy mô, trung tâm, phòng khám) phải đăng ký doanh nghiệp và được Bộ Y tế cấp phép kinh doanh khám chữa bệnh (thời hạn xem xét 30 ngày).",
+      "patient_rights_referral_vi": "Quyền bình đẳng được khám chữa bệnh và khiếu nại (Điều 6); chuyển tuyến từ tuyến ban đầu lên tuyến cao nhất, cấp cứu vào thẳng (Điều 15); cơ sở tư phải báo giá trước khi điều trị.",
+      "source_ids": ["LA-03", "LA-01"],
+      "claim_ids": ["LA-C06", "LA-C07", "LA-C08", "LA-C09", "LA-C10", "LA-C11"]
+    },
+    "bhyt": {
+      "headline_vi": "Luật Bảo hiểm y tế số 60/QH (2018)",
+      "model_vi": "BHYT quốc gia một quỹ (Quỹ BHYT quốc gia) với đóng góp hỗn hợp: ngân sách Chính phủ, phần chuyển từ BHXH, đóng góp của người dân (trả trước hoặc tại điểm dịch vụ); người nghèo được miễn; BHYT thương mại tự nguyện song song.",
+      "source_ids": ["LA-02", "LA-01", "LA-03"],
+      "claim_ids": ["LA-C12", "LA-C13", "LA-C14", "LA-C15", "LA-C16", "LA-C17", "LA-C18"]
+    },
+    "benh_man_tinh": {
+      "status_vi": "Có căn cứ ở cấp chăm sóc ban đầu: Luật CSSKBĐ 49/QH (2023) quy định phòng bệnh không lây nhiễm, khám chữa bệnh ban đầu, chăm sóc liên tục và chuyển tuyến. Chưa tìm thấy quy định luật riêng về quản lý bệnh mạn tính hay khám từ xa trong phạm vi rà soát.",
+      "source_ids": ["LA-04"],
+      "claim_ids": ["LA-C19", "LA-C20"]
+    },
+    "money_flow": {
+      "funding_sources_vi": [
+        "Ngân sách nhà nước (cam kết ≥9% chi ngân sách cho y tế)",
+        "Đóng góp của Chính phủ vào Quỹ BHYT",
+        "Phần đóng góp của thành viên BHXH chuyển sang Quỹ BHYT",
+        "Đóng góp của công dân không thuộc BHXH (trả trước hoặc tại điểm dịch vụ)",
+        "Thu trực tiếp từ người sử dụng dịch vụ; viện trợ"
+      ],
+      "pools_payers_vi": [
+        "Quỹ BHYT quốc gia – Văn phòng BHYT quốc gia (thuộc Bộ Y tế) là đơn vị ký hợp đồng và thanh toán"
+      ],
+      "providers_vi": [
+        "Cơ sở khám chữa bệnh theo 4 tuyến (trạm y tế, bệnh viện huyện, bệnh viện tỉnh/khu vực, bệnh viện trung ương/chuyên khoa) có hợp đồng dịch vụ",
+        "Cơ sở tư nhân được Bộ Y tế cấp phép (điều kiện tham gia BHYT chưa xác minh)"
+      ],
+      "patient_vi": "Thành viên BHYT khám ngoại trú tại cơ sở hợp đồng và theo chuyển tuyến; người không có BHYT tự chi trả; người nghèo miễn đóng góp.",
+      "basis_note_vi": "Mô hình tóm lược dựa trên [LA-01, Điều 30–31], [LA-02, Điều 10, 20, 24, 29, 33, 36, 39, 53], [LA-03, Điều 52–53].",
+      "source_ids": ["LA-01", "LA-02", "LA-03"]
+    }
+  },
+  "matrix": {
+    "nen_tang": {"label_vi": "Luật Y tế 38/QH", "year": "2023", "source_ids": ["LA-01"]},
+    "kcb": {"label_vi": "Luật KCB (sửa đổi) 48/QH", "year": "2023", "source_ids": ["LA-03"]},
+    "bhyt": {"label_vi": "Luật BHYT 60/QH", "year": "2018", "source_ids": ["LA-02"]}
+  },
+  "schemes": [
+    {
+      "scheme": "BHYT quốc gia (NHI) – hệ thống BHYT nhân dân và BHYT trong BHXH",
+      "financing_model_vi": "Bảo hiểm y tế xã hội một quỹ, tài trợ hỗn hợp: ngân sách Chính phủ + phần từ BHXH + đóng góp người dân; miễn đóng cho người nghèo",
+      "payer": "Quỹ BHYT quốc gia; Văn phòng BHYT quốc gia (NHIB) thuộc Bộ Y tế ký hợp đồng và thanh toán",
+      "funding_source_vi": "Đóng góp của Chính phủ; của thành viên BHXH quốc gia; của công dân không thuộc BHXH; thu hợp pháp khác (Điều 36)",
+      "eligible_population_vi": "Công dân Lào không là thành viên BHXH; người được bảo hiểm và người hưởng quyền trong hệ thống BHXH; người mua bảo hiểm thương mại (Điều 13); điều kiện có hộ khẩu/CMND hoặc giấy tờ chính thức (Điều 14)",
+      "benefits_vi": "Quyền lợi y tế (khám, chẩn đoán, điều trị, phục hồi chức năng, nâng cao sức khỏe, phòng bệnh) và quyền lợi phi y tế (ăn, đi lại, chuyển viện); loại trừ chương trình dọc (HIV, lao, sốt rét, phong), thẩm mỹ, phòng đặc biệt, khám sức khỏe định kỳ (Điều 19–22)",
+      "outpatient_access_vi": "Ốm thông thường: khám ngoại trú tại cơ sở có hợp đồng; chuyển tuyến lên khi vượt khả năng; cấp cứu/nằm viện dùng cơ sở bất kỳ (Điều 20)",
+      "payment_method_vi": "Thanh toán theo hợp đồng dịch vụ: cơ sở báo cáo trước ngày 15 tháng sau, Văn phòng BHYT trả trong 10 ngày làm việc (Điều 32–33); phương thức tính chi phí cụ thể chưa xác minh",
+      "provider_contracting_vi": "Hợp đồng giữa Văn phòng BHYT và cơ sở khám chữa bệnh (Điều 24–25); luật định nghĩa cơ sở gồm bệnh viện các tuyến và 'cơ sở khác do Bộ Y tế quy định' – điều kiện cho cơ sở tư chưa xác minh",
+      "legal_basis_source_ids": ["LA-02"],
+      "claim_source_ids": ["LA-02", "LA-03"],
+      "verification_grade": "B"
+    },
+    {
+      "scheme": "BHYT trong hệ thống bảo hiểm thương mại (tự nguyện)",
+      "financing_model_vi": "Bảo hiểm tư nhân tự nguyện theo Luật Bảo hiểm",
+      "payer": "Doanh nghiệp bảo hiểm (theo Luật Bảo hiểm – chưa rà soát)",
+      "funding_source_vi": "Phí bảo hiểm do người mua trả",
+      "eligible_population_vi": "Người tự nguyện mua bảo hiểm sức khỏe, gồm người tự kinh doanh (Điều 12–13)",
+      "benefits_vi": "Theo hợp đồng và Luật Bảo hiểm – chưa xác minh",
+      "outpatient_access_vi": "Chưa xác minh",
+      "payment_method_vi": "Chưa xác minh",
+      "provider_contracting_vi": "Chưa xác minh",
+      "legal_basis_source_ids": ["LA-02"],
+      "claim_source_ids": ["LA-02"],
+      "verification_grade": "B"
+    }
+  ],
+  "timeline": [
+    {"date": "2018-12-13", "event_vi": "Quốc hội thông qua Luật BHYT số 60/QH (Nghị quyết 114/QH)", "event_type": "ban hành", "source_id": "LA-02", "in_force_at_lock": true},
+    {"date": "2019-01-25", "event_vi": "Chủ tịch nước công bố Luật BHYT (Sắc lệnh 149/CTN)", "event_type": "công bố", "source_id": "LA-02", "in_force_at_lock": true},
+    {"date": "2023-07-17", "event_vi": "Quốc hội thông qua Luật Y tế số 38/QH (Nghị quyết 88/QH)", "event_type": "ban hành", "source_id": "LA-01", "in_force_at_lock": true},
+    {"date": "2023-08-30", "event_vi": "Chủ tịch nước công bố Luật Y tế (Sắc lệnh 094/CTN)", "event_type": "công bố", "source_id": "LA-01", "in_force_at_lock": true},
+    {"date": "2023-09-25", "event_vi": "Luật Y tế 38/QH có hiệu lực", "event_type": "có hiệu lực", "source_id": "LA-01", "in_force_at_lock": true},
+    {"date": "2023-11-20", "event_vi": "Quốc hội thông qua Luật KCB (sửa đổi) 48/QH và Luật CSSKBĐ 49/QH (Nghị quyết 106/QH, 107/QH)", "event_type": "ban hành", "source_id": "LA-03", "in_force_at_lock": true},
+    {"date": "2024-01-05", "event_vi": "Công bố Luật KCB sửa đổi (Sắc lệnh 006/CTN) và Luật CSSKBĐ (Sắc lệnh 007/CTN)", "event_type": "công bố", "source_id": "LA-04", "in_force_at_lock": true},
+    {"date": "2024-01-09", "event_vi": "Luật KCB (sửa đổi) 48/QH có hiệu lực, thay thế Luật KCB 58/QH (24/12/2014)", "event_type": "có hiệu lực", "source_id": "LA-03", "in_force_at_lock": true},
+    {"date": "2024-02-04", "event_vi": "Luật CSSKBĐ 49/QH có hiệu lực", "event_type": "có hiệu lực", "source_id": "LA-04", "in_force_at_lock": true},
+    {"date": "2024-10-15", "event_vi": "Bộ Y tế và WHO tổ chức phổ biến ba luật y tế mới", "event_type": "công bố", "source_id": "LA-05", "in_force_at_lock": true}
+  ],
+  "recent_changes": [
+    {"date": "2024-02-04", "change_vi": "Luật CSSKBĐ mới có hiệu lực: tình nguyện viên y tế thôn bản, làng y tế kiểu mẫu, ủy ban CSSKBĐ các cấp.", "status": "đang hiệu lực", "source_ids": ["LA-04"], "verification_grade": "B"},
+    {"date": "2024-01-09", "change_vi": "Luật KCB sửa đổi có hiệu lực: bổ sung quy định cấp phép kinh doanh cơ sở tư, giấy phép hành nghề do Hội đồng Quản lý nghề y tế cấp.", "status": "đang hiệu lực", "source_ids": ["LA-03"], "verification_grade": "B"},
+    {"date": "2023-09-25", "change_vi": "Luật Y tế 38/QH có hiệu lực, cam kết chi ngân sách cho y tế từ 9% trở lên.", "status": "đang hiệu lực", "source_ids": ["LA-01"], "verification_grade": "B"}
+  ],
+  "review_log": {
+    "changes_vs_seed_vi": [
+      "Seed LA-01 xác nhận: Lao Trade Portal liệt kê Luật Y tế 38/QH ngày 17/7/2023; đã đọc bản scan tiếng Lào kèm Sắc lệnh 094/CTN, hiệu lực 25/9/2023.",
+      "Seed LA-02: PDF tiếng Anh trên nhib-laos.gov.la không truy cập được (lỗi DNS); thay bằng bản scan tiếng Lào (bản sao tệp Công báo 60ສພຊ2019.pdf) – xác nhận số luật 60/QH, Nghị quyết 114/QH, Sắc lệnh 149/CTN ngày 25/01/2019.",
+      "Seed LA-03 (WHO 15/10/2024) giữ làm nguồn P3 (đổi mã thành LA-05); đã tìm được số hiệu: Luật KCB sửa đổi 48/QH và Luật CSSKBĐ 49/QH, cùng ngày 20/11/2023, công bố bằng Sắc lệnh 006/CTN và 007/CTN ngày 05/01/2024.",
+      "Bổ sung LA-03 (Luật KCB sửa đổi) và LA-04 (Luật CSSKBĐ) từ PDF gốc trên na.gov.la."
+    ],
+    "inaccessible_urls": [
+      {"url": "https://nhib-laos.gov.la/data/document/Law%20on%20Health%20Insurance_Eng.pdf", "error": "getaddrinfo ENOTFOUND (DNS không phân giải từ máy rà soát)"},
+      {"url": "https://nhib-laos.gov.la/legislature/law.php", "error": "Không tải trực tiếp được (DNS); đã đọc qua công cụ Exa"},
+      {"url": "https://laoofficialgazette.gov.la/kcfinder/upload/files/60%E0%BA%AA%E0%BA%9E%E0%BA%8A2019.pdf", "error": "Connection reset (ECONNRESET)"},
+      {"url": "https://laoofficialgazette.gov.la/index.php?r=site/listlaw", "error": "Connection reset (ECONNRESET)"}
+    ],
+    "unverified_vi": [
+      "Không truy cập được Công báo Lào nên chưa xác minh ngày đăng Công báo và các sửa đổi sau năm công bố của cả bốn luật – vì vậy không gán hạng A.",
+      "Ngày hiệu lực chính xác của Luật BHYT 60/QH (phụ thuộc ngày đăng Công báo + 15 ngày).",
+      "Tỷ lệ phân bổ từ quỹ BHXH sang Quỹ BHYT (Điều 38): bản scan và bản OCR cho kết quả khác nhau – không sử dụng.",
+      "Mức đồng chi trả cụ thể, mức đóng, phương thức thanh toán chi tiết (định suất/theo ca) và điều kiện cơ sở tư ký hợp đồng BHYT – thuộc văn bản dưới luật, chưa rà soát.",
+      "Có tài liệu ILO (2025, chỉ là đầu mối) nhắc tới dự thảo Luật BHYT mới; chưa tìm thấy văn bản đã được Quốc hội thông qua tại mốc 09/12/2026."
+    ],
+    "next_sources_vi": [
+      "Công báo Lào (laoofficialgazette.gov.la) qua trình duyệt/mạng khác để lấy ngày đăng và kiểm tra sửa đổi.",
+      "Trang văn bản dưới luật của NHIB (nhib-laos.gov.la/legislature/regulation.php) về mức đóng, đồng chi trả, phương thức chi trả.",
+      "Trang Quốc hội Lào (na.gov.la) – danh mục luật hiện hành, kiểm tra Luật BHYT sửa đổi (nếu có) tại các kỳ họp 2025–2026."
+    ]
+  }
+}

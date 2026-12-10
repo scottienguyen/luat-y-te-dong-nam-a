@@ -1,0 +1,1019 @@
+{
+  "country_code": "ID",
+  "country_name_vi": "Indonesia",
+  "country_name_en": "Indonesia",
+  "accessed_at": "2026-12-09",
+  "sources": [
+    {
+      "source_id": "ID-01",
+      "pillar": "nen_tang",
+      "official_title": "Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan",
+      "original_language": "id",
+      "title_vi": "Luật số 17/2023 về Y tế",
+      "instrument_type": "Luật",
+      "instrument_number": "UU 17/2023 (LN 2023 No. 105, TLN 6887)",
+      "issuing_authority": "Presiden Republik Indonesia / DPR",
+      "issued_date": "2023-08-08",
+      "publication_date": "2023-08-08",
+      "effective_date": "2023-08-08",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2023-08-08",
+      "amendments": [],
+      "repeals_or_replacements": [
+        "Bãi bỏ 11 luật, gồm UU 36/2009 (Kesehatan), UU 44/2009 (Rumah Sakit), UU 29/2004 (Praktik Kedokteran), UU 36/2014 (Tenaga Kesehatan), UU 38/2014, UU 18/2014, UU 20/2013, UU 6/2018, UU 4/2019, UU 4/1984, Ordonansi Obat Keras 1949"
+      ],
+      "relevant_court_decisions": [
+        "Putusan MK 182/PUU-XXII/2024 (30/01/2026)",
+        "Putusan MK 111/PUU-XXII/2024 (30/01/2026)",
+        "Putusan MK 49/PUU-XXII/2024 (03/01/2025)"
+      ],
+      "article_reference": "Pasal 4, 5, 39, 165, 167, 172, 260, 263–264, 276, 409, 411",
+      "original_excerpt": "Program jaminan kesehatan sebagaimana dimaksud pada ayat (1) bersifat wajib bagi seluruh penduduk. (Pasal 411 ayat (2))",
+      "summary_vi": "Luật y tế tổng hợp (omnibus) thay thế 11 luật chuyên ngành: quyền và nghĩa vụ, trách nhiệm nhà nước, cơ sở y tế, nhân lực y tế, tài chính y tế, bảo hiểm y tế bắt buộc qua cơ quan an sinh xã hội.",
+      "source_type": "P1",
+      "official_url": "https://peraturan.bpk.go.id/Details/258028/uu-no-17-tahun-2023",
+      "supporting_url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2023uu017.pdf",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "A",
+      "grade_reason_vi": "Đã đọc toàn văn bản tiếng Indonesia (bản sao Setneg trên JDIH Bộ Y tế) và trang hồ sơ JDIH BPK: trạng thái 'Berlaku', không có mục 'Diubah dengan', liệt kê 3 phán quyết MK (uji materi).",
+      "translation_note_vi": "Trích dẫn từ bản PDF scan có OCR; bản tiếng Anh trên JDIH Kemenkes là bản dịch tham khảo. Diễn giải tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": "Các phán quyết MK tuyên một số điều/cụm từ 'bertentangan dengan UUD 1945' có điều kiện (Pasal 1 angka 26, 212(2), 268(2), 270 huruf a, 272(2),(5), 291(2), 311(1), 421(3)) và tuyên vô hiệu cụm từ 'serta etika dan disiplin profesi' tại Pasal 421(2) huruf b. Văn bản vẫn 'Berlaku' nhưng các điều này phải đọc theo phán quyết."
+    },
+    {
+      "source_id": "ID-02",
+      "pillar": "kcb",
+      "official_title": "Peraturan Pemerintah Nomor 28 Tahun 2024 tentang Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan",
+      "original_language": "id",
+      "title_vi": "Nghị định Chính phủ số 28/2024 hướng dẫn thi hành Luật Y tế 17/2023",
+      "instrument_type": "Nghị định/Quy định Chính phủ",
+      "instrument_number": "PP 28/2024 (LN 2024 No. 135, TLN 6952)",
+      "issuing_authority": "Presiden Republik Indonesia",
+      "issued_date": "2024-07-26",
+      "publication_date": "2024-07-26",
+      "effective_date": "2024-07-26",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2024-07-26",
+      "amendments": [],
+      "repeals_or_replacements": [
+        "Bãi bỏ 31 PP/Perpres (theo Pasal 1170), gồm PP 47/2016 (Fasilitas Pelayanan Kesehatan), PP 47/2021 (Perumahsakitan), PP 67/2019 (Pengelolaan Tenaga Kesehatan), PP 46/2014 (Sistem Informasi Kesehatan)…"
+      ],
+      "relevant_court_decisions": [],
+      "article_reference": null,
+      "original_excerpt": null,
+      "summary_vi": "Văn bản hướng dẫn chung của UU 17/2023: dịch vụ y tế, nhân lực y tế, cơ sở y tế, dược – thiết bị, hệ thống thông tin, tài chính y tế, giám sát.",
+      "source_type": "P1",
+      "official_url": "https://peraturan.bpk.go.id/details/294077/pp-no-28-tahun-2024",
+      "supporting_url": null,
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc trang hồ sơ chính thức JDIH BPK (siêu dữ liệu, trạng thái 'Berlaku', danh mục văn bản bị bãi bỏ; 'Uji materi: Belum tersedia'); chưa đọc toàn văn 656 trang nên không trích điều khoản.",
+      "translation_note_vi": null,
+      "unresolved_issues": "Chưa đọc toàn văn; các quy định chi tiết về cấp phép cơ sở y tế, telemedicine trong PP này chưa được trích. Phán quyết MK 111/PUU-XXII/2024 yêu cầu quy định về Kolegium (Pasal 272(5) UU 17/2023) 'điều chỉnh theo phán quyết' – chưa kiểm tra PP sửa đổi."
+    },
+    {
+      "source_id": "ID-03",
+      "pillar": "nen_tang",
+      "official_title": "Putusan Mahkamah Konstitusi Nomor 182/PUU-XXII/2024 (Pengujian UU 17/2023 tentang Kesehatan)",
+      "original_language": "id",
+      "title_vi": "Phán quyết Tòa án Hiến pháp số 182/PUU-XXII/2024 về Luật Y tế 17/2023",
+      "instrument_type": "Phán quyết tòa án",
+      "instrument_number": "182/PUU-XXII/2024",
+      "issuing_authority": "Mahkamah Konstitusi Republik Indonesia",
+      "issued_date": "2026-01-30",
+      "publication_date": "2026-01-30",
+      "effective_date": "2026-01-30",
+      "legal_status": "đang hiệu lực",
+      "version_date": null,
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Pasal 268 ayat (2), 270 huruf a, 291 ayat (2), 311 ayat (1) UU 17/2023",
+      "original_excerpt": "Konsil sebagaimana dimaksud pada ayat (1) berkedudukan di bawah dan bertanggung jawab kepada Presiden dan dalam menjalankan perannya bersifat independen",
+      "summary_vi": "MK tuyên có điều kiện: Konsil (Hội đồng hành nghề) trực thuộc Tổng thống và độc lập; thành viên đại diện chính phủ gồm Bộ Y tế và Bộ Giáo dục đại học; chuẩn nghề nghiệp có sự tham gia của tổ chức nghề nghiệp; lập 'wadah tunggal' tổ chức nghề nghiệp trong 1 năm.",
+      "source_type": "P1",
+      "official_url": "https://tracking.mkri.id/index.php?id=182%2FPUU-XXII%2F2024&page=web.TrackPerkara",
+      "supporting_url": "https://peraturan.bpk.go.id/Details/258028/uu-no-17-tahun-2023",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Ngày tuyên án 30/01/2026 xác nhận trên hồ sơ theo dõi vụ việc của MK; nội dung phán quyết (amar) đọc qua tóm tắt chính thức trong mục 'Uji Materi' của JDIH BPK; chưa mở toàn văn bản án PDF.",
+      "translation_note_vi": "Tóm tắt tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": "Tóm tắt trên JDIH BPK đánh số 1), 2), 3), 5 – thiếu mục 4; cần đọc toàn văn putusan để xác nhận đủ phần quyết định. Việc thi hành (thành lập wadah tunggal trong 1 năm, tức đến khoảng 30/01/2027) chưa kiểm tra."
+    },
+    {
+      "source_id": "ID-04",
+      "pillar": "bhyt",
+      "official_title": "Peraturan Presiden Nomor 82 Tahun 2018 tentang Jaminan Kesehatan",
+      "original_language": "id",
+      "title_vi": "Quy định Tổng thống số 82/2018 về Bảo hiểm y tế (Jaminan Kesehatan – JKN)",
+      "instrument_type": "Quy định Tổng thống/Hoàng gia",
+      "instrument_number": "Perpres 82/2018 (LN 2018 No. 165)",
+      "issuing_authority": "Presiden Republik Indonesia",
+      "issued_date": "2018-09-17",
+      "publication_date": "2018-09-18",
+      "effective_date": "2018-09-18",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2024-05-08",
+      "amendments": [
+        "Perpres 75/2019 (LN 2019 No. 210) – sửa lần 1",
+        "Perpres 64/2020 (LN 2020 No. 130) – sửa lần 2",
+        "Perpres 59/2024 (08/05/2024, LN 2024 No. 82) – sửa lần 3"
+      ],
+      "repeals_or_replacements": [
+        "Bãi bỏ Perpres 12/2013 và các lần sửa đổi (111/2013, 19/2016, 28/2016) – Pasal 107"
+      ],
+      "relevant_court_decisions": [],
+      "article_reference": "Pasal 2, 3, 4, 6, 6A, 46, 46A, 48, 52, 55, 63, 67, 68, 71, 103B",
+      "original_excerpt": "Fasilitas Kesehatan milik swasta yang memenuhi persyaratan dapat menjalin kerja sama dengan BPJS Kesehatan. (Pasal 67 ayat (3))",
+      "summary_vi": "Văn bản khung vận hành JKN: đối tượng (PBI/không PBI), mức đóng, quyền lợi, khám theo tuyến bắt đầu từ FKTP, ký hợp đồng với cơ sở công/tư, định giá và thanh toán (capitation, INA-CBG), KRIS.",
+      "source_type": "P1",
+      "official_url": "https://peraturan.bpk.go.id/Details/94711/perpres-no-82-tahun-2018",
+      "supporting_url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2018/82TAHUN2018PERPRES.pdf",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "A",
+      "grade_reason_vi": "Đã đọc toàn văn bản gốc (bản sao Setkab), trang hồ sơ JDIH BPK liệt kê đủ 3 lần sửa đổi, đọc toàn văn Perpres 59/2024 và phần sửa đổi về mức đóng của Perpres 64/2020; không thấy văn bản sửa đổi/thay thế mới tại mốc rà soát.",
+      "translation_note_vi": "Diễn giải tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": "Chưa có bản hợp nhất chính thức; chưa đọc toàn văn Perpres 75/2019 và toàn bộ danh mục điều sửa bởi Perpres 64/2020 – các điều 55, 67, 68 không nằm trong danh mục sửa của Perpres 59/2024 nhưng chưa loại trừ hoàn toàn khả năng bị sửa năm 2019/2020. Dự thảo Perpres Jaminan Kesehatan mới (xem ID-13) chưa ban hành tại mốc rà soát."
+    },
+    {
+      "source_id": "ID-05",
+      "pillar": "bhyt",
+      "official_title": "Peraturan Menteri Sosial Nomor 3 Tahun 2026 tentang Persyaratan dan Tata Cara Perubahan Data Penerima Bantuan Iuran Jaminan Kesehatan",
+      "original_language": "id",
+      "title_vi": "Quy định Bộ trưởng Xã hội số 3/2026 về điều kiện và thủ tục thay đổi dữ liệu người được hỗ trợ đóng BHYT (PBI)",
+      "instrument_type": "Thông tư/Quy định bộ",
+      "instrument_number": "Permensos 3/2026 (BN 2026 No. 50)",
+      "issuing_authority": "Menteri Sosial",
+      "issued_date": "2026-01-19",
+      "publication_date": "2026-01-22",
+      "effective_date": "2026-01-22",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2026-01-22",
+      "amendments": [],
+      "repeals_or_replacements": [
+        "Bãi bỏ Permensos 21/2019"
+      ],
+      "relevant_court_decisions": [],
+      "article_reference": null,
+      "original_excerpt": null,
+      "summary_vi": "Hướng dẫn thay đổi dữ liệu người thụ hưởng PBI Jaminan Kesehatan dựa trên Dữ liệu xã hội – kinh tế quốc gia hợp nhất (DTSEN); thủ tục, sửa dữ liệu và kinh phí.",
+      "source_type": "P1",
+      "official_url": "https://peraturan.bpk.go.id/Details/344537/permensos-no-3-tahun-2026",
+      "supporting_url": null,
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc trang hồ sơ chính thức JDIH BPK (siêu dữ liệu, căn cứ pháp lý, văn bản bị bãi bỏ); chưa đọc toàn văn.",
+      "translation_note_vi": null,
+      "unresolved_issues": "Chỉ dùng để xác nhận cơ chế xác định đối tượng PBI do Bộ Xã hội quản lý; nội dung chi tiết chưa trích."
+    },
+    {
+      "source_id": "ID-06",
+      "pillar": "bhyt",
+      "official_title": "Peraturan Presiden Nomor 59 Tahun 2024 tentang Perubahan Ketiga atas Peraturan Presiden Nomor 82 Tahun 2018 tentang Jaminan Kesehatan",
+      "original_language": "id",
+      "title_vi": "Quy định Tổng thống số 59/2024 sửa đổi lần ba Perpres 82/2018 về Bảo hiểm y tế (KRIS)",
+      "instrument_type": "Quy định Tổng thống/Hoàng gia",
+      "instrument_number": "Perpres 59/2024 (LN 2024 No. 82)",
+      "issuing_authority": "Presiden Republik Indonesia",
+      "issued_date": "2024-05-08",
+      "publication_date": "2024-05-08",
+      "effective_date": "2024-05-08",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2024-05-08",
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Pasal I angka 1–24 (Pasal 1 angka 4a–4b, 6, 6A, 7, 15, 27, 32, 42, 46, 46A, 47, 48, 51, 52, 54A–54B dihapus, 64, 69, 71, 72, 83, 98, 99, 103B)",
+      "original_excerpt": "Kelas Rawat Inap Standar adalah standar minimum pelayanan rawat inap yang diterima oleh Peserta. (Pasal 1 angka 4b)",
+      "summary_vi": "Đưa vào 'nhu cầu y tế cơ bản' và Phòng nội trú tiêu chuẩn (KRIS, 12 tiêu chí); hạn áp dụng KRIS toàn bộ ở bệnh viện ký hợp đồng với BPJS là 30/6/2025; quyền lợi, giá và mức đóng mới phải được ấn định chậm nhất 1/7/2025.",
+      "source_type": "P1",
+      "official_url": "https://peraturan.bpk.go.id/Details/285181/perpres-no-59-tahun-2024",
+      "supporting_url": "https://jdih.djsn.go.id/assets/file/peraturan%20presiden%20nomor%2059%20tahun%202024.pdf",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "A",
+      "grade_reason_vi": "Đã đọc toàn văn (bản sao Setneg trên JDIH DJSN) và trang hồ sơ JDIH BPK (Berlaku, chưa bị sửa); tìm kiếm không thấy Perpres sửa đổi/thay thế được ban hành đến mốc rà soát.",
+      "translation_note_vi": "Diễn giải tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": "Pasal 103B(8) yêu cầu ấn định quyền lợi, giá và mức đóng chậm nhất 1/7/2025; chưa tìm thấy văn bản ấn định trong phạm vi rà soát. Theo tin Kontan 09/6/2026 (P3) dự thảo Perpres mới (KRIS, RBKP, ID-DRG) còn ở Setneg; không dùng làm căn cứ quy phạm."
+    },
+    {
+      "source_id": "ID-07",
+      "pillar": "bhyt",
+      "official_title": "Peraturan Presiden Nomor 64 Tahun 2020 tentang Perubahan Kedua atas Peraturan Presiden Nomor 82 Tahun 2018 tentang Jaminan Kesehatan",
+      "original_language": "id",
+      "title_vi": "Quy định Tổng thống số 64/2020 sửa đổi lần hai Perpres 82/2018 (mức đóng BHYT)",
+      "instrument_type": "Quy định Tổng thống/Hoàng gia",
+      "instrument_number": "Perpres 64/2020 (LN 2020 No. 130)",
+      "issuing_authority": "Presiden Republik Indonesia",
+      "issued_date": null,
+      "publication_date": null,
+      "effective_date": null,
+      "legal_status": "đang hiệu lực",
+      "version_date": null,
+      "amendments": [
+        "Một số điều được Perpres 59/2024 sửa tiếp (vd. Pasal 32, 42; Pasal 54A, 54B bị bãi bỏ)"
+      ],
+      "repeals_or_replacements": [
+        "Xóa Pasal 28 và Pasal 31 của Perpres 82/2018"
+      ],
+      "relevant_court_decisions": [],
+      "article_reference": "Pasal I angka 2 (Pasal 29), angka 3 (Pasal 30), angka 6 (Pasal 34)",
+      "original_excerpt": "Iuran bagi Peserta PBI Jaminan Kesehatan yaitu sebesar Rp42.000,00 (empat puluh dua ribu rupiah) per orang per bulan. (Pasal 29 ayat (1))",
+      "summary_vi": "Quy định mức đóng: PBI 42.000 Rp/người/tháng do Trung ương trả (địa phương góp theo năng lực); PPU 5% lương (4% chủ, 1% người lao động); PBPU/BP hạng I 150.000, II 100.000, III 42.000 Rp (từ 2021: 35.000 người tham gia + 7.000 Nhà nước hỗ trợ).",
+      "source_type": "P1",
+      "official_url": "https://peraturan.bpk.go.id/Download/127554/Perpres%20Nomor%2064%20Tahun%202020.pdf",
+      "supporting_url": "https://jdih.kemenkeu.go.id/api/download/179608f7-a2a0-41c0-aaec-e7d60eb36054/64TAHUN2020PERPRES.pdf",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc các điều về mức đóng (Pasal 29, 30, 32, 34, 34A) trong bản PDF chính thức; chưa đọc toàn văn và chưa mở trang hồ sơ BPK của Perpres 64/2020 nên ngày ban hành chưa xác minh.",
+      "translation_note_vi": null,
+      "unresolved_issues": "Mức đóng gắn với hạng phòng I/II/III; Perpres 59/2024 (Pasal 103B(7)–(8)) yêu cầu ấn định lại mức đóng gắn với KRIS nhưng chưa tìm thấy văn bản mới – mức đóng nêu trên là mức tìm thấy trong văn bản đang hiệu lực, cần kiểm tra lại khi Perpres mới được ban hành."
+    },
+    {
+      "source_id": "ID-08",
+      "pillar": "bhyt",
+      "official_title": "Undang-Undang Nomor 40 Tahun 2004 tentang Sistem Jaminan Sosial Nasional",
+      "original_language": "id",
+      "title_vi": "Luật số 40/2004 về Hệ thống an sinh xã hội quốc gia (SJSN)",
+      "instrument_type": "Luật",
+      "instrument_number": "UU 40/2004 (LN 2004 No. 150, TLN 4456)",
+      "issuing_authority": "Presiden Republik Indonesia / DPR",
+      "issued_date": "2004-10-19",
+      "publication_date": "2004-10-19",
+      "effective_date": "2004-10-19",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2004-10-19",
+      "amendments": [
+        "UU 11/2020 (Cipta Kerja)",
+        "Perppu 2/2022 (Cipta Kerja)",
+        "UU 6/2023 (Penetapan Perppu 2/2022 Cipta Kerja, LN 2023 No. 41)",
+        "UU 4/2023 (Pengembangan dan Penguatan Sektor Keuangan)"
+      ],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Pasal 17, 19, 20, 22, 24",
+      "original_excerpt": "Jaminan kesehatan diselenggarakan secara nasional berdasarkan prinsip asuransi sosial dan prinsip ekuitas. (Pasal 19 ayat (1))",
+      "summary_vi": "Luật khung an sinh xã hội: bảo hiểm y tế quốc gia theo nguyên tắc bảo hiểm xã hội và công bằng; Nhà nước đóng cho người nghèo/không có khả năng; trả cho cơ sở y tế theo thỏa thuận BPJS – hiệp hội cơ sở y tế.",
+      "source_type": "P1",
+      "official_url": "https://peraturan.bpk.go.id/Details/40787/uu-no-40-tahun-2004",
+      "supporting_url": "https://peraturan.bpk.go.id/Download/30525/UU%20Nomor%2040%20Tahun%202004.pdf",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc trang hồ sơ BPK (Berlaku, danh mục văn bản sửa đổi) và các Pasal 17, 19, 20, 22, 24 trong bản gốc; chưa đối chiếu nội dung từng lần sửa đổi (Cipta Kerja, UU 4/2023).",
+      "translation_note_vi": null,
+      "unresolved_issues": "Chưa xác minh các sửa đổi của UU 6/2023 và UU 4/2023 có chạm tới Pasal 17–24 về jaminan kesehatan hay không; trích dẫn theo văn bản gốc 2004."
+    },
+    {
+      "source_id": "ID-09",
+      "pillar": "bhyt",
+      "official_title": "Undang-Undang Nomor 24 Tahun 2011 tentang Badan Penyelenggara Jaminan Sosial",
+      "original_language": "id",
+      "title_vi": "Luật số 24/2011 về Cơ quan thực hiện an sinh xã hội (BPJS)",
+      "instrument_type": "Luật",
+      "instrument_number": "UU 24/2011 (LN 2011 No. 116, TLN 5256)",
+      "issuing_authority": "Presiden Republik Indonesia / DPR",
+      "issued_date": "2011-11-25",
+      "publication_date": "2011-11-25",
+      "effective_date": "2011-11-25",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2011-11-25",
+      "amendments": [
+        "UU 11/2020 (Cipta Kerja)",
+        "Perppu 2/2022",
+        "UU 6/2023 (LN 2023 No. 41)"
+      ],
+      "repeals_or_replacements": [
+        "Bãi bỏ UU 3/1992 (Jamsostek)"
+      ],
+      "relevant_court_decisions": [
+        "Putusan MK 72/PUU-XVII/2019: Pasal 57 huruf f và Pasal 65 ayat (2) vô hiệu"
+      ],
+      "article_reference": "Pasal 5, 6 ayat (1), 7, 11 huruf d–e, 14, 19",
+      "original_excerpt": "BPJS Kesehatan sebagaimana dimaksud dalam Pasal 5 ayat (2) huruf a menyelenggarakan program jaminan kesehatan. (Pasal 6 ayat (1))",
+      "summary_vi": "Thành lập BPJS Kesehatan (pháp nhân công, chịu trách nhiệm trước Tổng thống) để vận hành bảo hiểm y tế; thẩm quyền thỏa thuận mức thanh toán và ký/chấm dứt hợp đồng với cơ sở y tế; mọi người (kể cả người nước ngoài làm việc ≥6 tháng) phải tham gia.",
+      "source_type": "P1",
+      "official_url": "https://peraturan.bpk.go.id/Details/39268/uu-no-24-tahun-2011",
+      "supporting_url": "https://peraturan.bpk.go.id/Download/28701/UU%2024%20Tahun%202011.pdf",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc trang hồ sơ BPK (Berlaku, văn bản sửa đổi, phán quyết MK) và các điều trích trong bản gốc; chưa đối chiếu nội dung sửa đổi của Cipta Kerja.",
+      "translation_note_vi": null,
+      "unresolved_issues": "Chưa xác minh điều nào bị UU 6/2023 sửa (nhiều khả năng liên quan BPJS Ketenagakerjaan) – không suy diễn."
+    },
+    {
+      "source_id": "ID-10",
+      "pillar": "kcb",
+      "official_title": "Putusan Mahkamah Konstitusi Nomor 111/PUU-XXII/2024 (Pengujian UU 17/2023 tentang Kesehatan)",
+      "original_language": "id",
+      "title_vi": "Phán quyết Tòa án Hiến pháp số 111/PUU-XXII/2024 về Kolegium và giám sát hành nghề",
+      "instrument_type": "Phán quyết tòa án",
+      "instrument_number": "111/PUU-XXII/2024",
+      "issuing_authority": "Mahkamah Konstitusi Republik Indonesia",
+      "issued_date": "2026-01-30",
+      "publication_date": "2026-01-30",
+      "effective_date": "2026-01-30",
+      "legal_status": "đang hiệu lực",
+      "version_date": null,
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Pasal 1 angka 26, 272 ayat (2) dan (5), 421 ayat (2) huruf b dan ayat (3) UU 17/2023",
+      "original_excerpt": "Kolegium sebagaimana dimaksud pada ayat (1) merupakan unsur keanggotaan Konsil dan dalam menjalankan perannya bersifat independen.",
+      "summary_vi": "Kolegium là thành phần thành viên (không phải 'công cụ') của Konsil và hoạt động độc lập; PP về Kolegium phải điều chỉnh theo phán quyết; cụm từ 'serta etika dan disiplin profesi' ở Pasal 421(2)b bị vô hiệu.",
+      "source_type": "P1",
+      "official_url": "https://tracking.mkri.id/index.php?id=111%2FPUU-XXII%2F2024&page=web.TrackPerkara",
+      "supporting_url": "https://peraturan.bpk.go.id/Details/258028/uu-no-17-tahun-2023",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Ngày tuyên án xác nhận trên hồ sơ MK; nội dung amar đọc qua mục 'Uji Materi' của JDIH BPK; chưa đọc toàn văn bản án.",
+      "translation_note_vi": "Tóm tắt tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": null
+    },
+    {
+      "source_id": "ID-11",
+      "pillar": "kcb",
+      "official_title": "Putusan Mahkamah Konstitusi Nomor 49/PUU-XXII/2024 (Pengujian UU 17/2023 tentang Kesehatan)",
+      "original_language": "id",
+      "title_vi": "Phán quyết Tòa án Hiến pháp số 49/PUU-XXII/2024 về chuyển tiếp đào tạo nghề nghiệp",
+      "instrument_type": "Phán quyết tòa án",
+      "instrument_number": "49/PUU-XXII/2024",
+      "issuing_authority": "Mahkamah Konstitusi Republik Indonesia",
+      "issued_date": "2025-01-03",
+      "publication_date": "2025-01-03",
+      "effective_date": "2025-01-03",
+      "legal_status": "đang hiệu lực",
+      "version_date": null,
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Pasal 212 ayat (2) UU 17/2023",
+      "original_excerpt": null,
+      "summary_vi": "Pasal 212(2) chỉ áp dụng cho sinh viên y tế bậc cử nhân nhập học sau khi UU 17/2023 có hiệu lực; người học theo UU 36/2014 được học chương trình nghề nghiệp rút gọn trước khi gia hạn SIP.",
+      "source_type": "P1",
+      "official_url": "https://tracking.mkri.id/index.php?id=49%2FPUU-XXII%2F2024&page=web.TrackPerkara",
+      "supporting_url": "https://peraturan.bpk.go.id/Details/258028/uu-no-17-tahun-2023",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Ngày tuyên án 03/01/2025 xác nhận trên hồ sơ MK; amar đọc qua JDIH BPK; chưa đọc toàn văn bản án.",
+      "translation_note_vi": "Tóm tắt tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": null
+    },
+    {
+      "source_id": "ID-12",
+      "pillar": "nen_tang",
+      "official_title": "Peraturan Presiden Nomor 13 Tahun 2026 tentang Pengelolaan Kesehatan",
+      "original_language": "id",
+      "title_vi": "Quy định Tổng thống số 13/2026 về Quản trị y tế (thay Perpres 72/2012 về Hệ thống y tế quốc gia)",
+      "instrument_type": "Quy định Tổng thống/Hoàng gia",
+      "instrument_number": "Perpres 13/2026 (LN 2026 No. 25)",
+      "issuing_authority": "Presiden Republik Indonesia",
+      "issued_date": "2026-03-11",
+      "publication_date": "2026-03-11",
+      "effective_date": "2026-03-11",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2026-03-11",
+      "amendments": [],
+      "repeals_or_replacements": [
+        "Bãi bỏ Perpres 72/2012 tentang Sistem Kesehatan Nasional"
+      ],
+      "relevant_court_decisions": [],
+      "article_reference": null,
+      "original_excerpt": null,
+      "summary_vi": "Thi hành Pasal 21(3) và 416 UU 17/2023: quản trị y tế trong hệ thống y tế quốc gia, phân tầng trung ương – địa phương.",
+      "source_type": "P1",
+      "official_url": "https://peraturan.bpk.go.id/Details/348120/perpres-no-13-tahun-2026",
+      "supporting_url": null,
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc trang hồ sơ chính thức JDIH BPK (siêu dữ liệu, căn cứ, văn bản bị bãi bỏ); chưa đọc toàn văn 241 trang.",
+      "translation_note_vi": null,
+      "unresolved_issues": "Văn bản mới phát hiện ngoài danh mục seed; nội dung chi tiết chưa trích."
+    },
+    {
+      "source_id": "ID-13",
+      "pillar": "bhyt",
+      "official_title": "DJPP Gelar Rapat Harmonisasi Rancangan Perpres Jaminan Kesehatan (berita, 20 Februari 2026)",
+      "original_language": "id",
+      "title_vi": "Tin DJPP (Bộ Luật): họp hài hòa hóa dự thảo Quy định Tổng thống mới về Bảo hiểm y tế",
+      "instrument_type": "Thông báo/Tin tức",
+      "instrument_number": null,
+      "issuing_authority": "Direktorat Jenderal Peraturan Perundang-undangan, Kementerian Hukum",
+      "issued_date": "2026-02-20",
+      "publication_date": "2026-02-20",
+      "effective_date": null,
+      "legal_status": "chưa hiệu lực",
+      "version_date": null,
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": null,
+      "original_excerpt": "Rancangan Peraturan Presiden ini merupakan penyempurnaan dari Peraturan Presiden Nomor 82 Tahun 2018 tentang Jaminan Kesehatan sebagaimana telah beberapa kali diubah terakhir dengan Perpres 59 Tahun 2024",
+      "summary_vi": "Dự thảo Perpres Jaminan Kesehatan mới (kepesertaan, iuran, manfaat, KRIS, hợp tác cơ sở y tế, chống gian lận) được hài hòa hóa ngày 19/02/2026 – là dự thảo, chưa phải luật.",
+      "source_type": "P2",
+      "official_url": "https://djpp.kemenkum.go.id/publikasi/indeks-berita/djpp-gelar-rapat-harmonisasi-rancangan-perpres-jaminan-kesehatan",
+      "supporting_url": "https://nasional.kontan.co.id/news/perpres-jaminan-kesehatan-segera-terbit-pemerintah-siapkan-reformasi-besar-jkn",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "C",
+      "grade_reason_vi": "Chỉ là thông tin của cơ quan nhà nước về dự thảo; không có văn bản ban hành. Tin Kontan 09/6/2026 (P3) cho biết dự thảo đang ở Setneg từ 12/5/2026.",
+      "translation_note_vi": null,
+      "unresolved_issues": "Chỉ dùng để đánh dấu 'đang dự thảo'; không đưa vào nhóm đang áp dụng. Chưa tìm thấy Perpres mới được ban hành tính đến 09/12/2026 trong phạm vi rà soát (trang BPK của Perpres 82/2018 vẫn chỉ ghi 3 lần sửa)."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "ID-C01",
+      "pillar": "nen_tang",
+      "text_vi": "UU 17/2023 là luật y tế tổng hợp, có hiệu lực từ 08/08/2023, bãi bỏ 11 luật trong đó có Luật Y tế 36/2009, Luật Bệnh viện 44/2009, Luật Hành nghề y 29/2004.",
+      "citation": "[ID-01, metadata JDIH BPK]",
+      "source_ids": [
+        "ID-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "ID-C02",
+      "pillar": "nen_tang",
+      "text_vi": "Mọi người có quyền được hưởng dịch vụ y tế an toàn, có chất lượng, chi trả được; và có nghĩa vụ tham gia chương trình bảo hiểm y tế trong hệ thống an sinh xã hội quốc gia.",
+      "citation": "[ID-01, Pasal 4 ayat (1) huruf c; Pasal 5 ayat (1) huruf f]",
+      "source_ids": [
+        "ID-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "ID-C03",
+      "pillar": "nen_tang",
+      "text_vi": "Trung ương và địa phương phải ưu tiên ngân sách y tế (ngoài lương) trong APBN/APBD, phân bổ theo kế hoạch tổng thể ngành y tế và ngân sách theo kết quả.",
+      "citation": "[ID-01, Pasal 409]",
+      "source_ids": [
+        "ID-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "ID-C04",
+      "pillar": "nen_tang",
+      "text_vi": "MK (30/01/2026, 182/PUU-XXII/2024) diễn giải có điều kiện: Konsil trực thuộc Tổng thống và độc lập; tổ chức nghề nghiệp y tế phải lập 'wadah tunggal' trong 1 năm.",
+      "citation": "[ID-03, Pasal 268 ayat (2), 311 ayat (1) UU 17/2023]",
+      "source_ids": [
+        "ID-03",
+        "ID-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Đọc amar qua tóm tắt JDIH BPK, chưa đọc toàn văn bản án."
+    },
+    {
+      "claim_id": "ID-C05",
+      "pillar": "kcb",
+      "text_vi": "Mọi cơ sở khám chữa bệnh phải có giấy phép kinh doanh (perizinan berusaha) do Trung ương hoặc địa phương cấp; cơ sở do Nhà nước, địa phương và khu vực tư nhân (masyarakat) vận hành.",
+      "citation": "[ID-01, Pasal 165 ayat (4)–(5)]",
+      "source_ids": [
+        "ID-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": "Đoạn cuối Pasal 165(5) bị lỗi OCR; chi tiết cấp phép nằm trong PP 28/2024 chưa đọc."
+    },
+    {
+      "claim_id": "ID-C06",
+      "pillar": "kcb",
+      "text_vi": "Tầng 1 (Puskesmas, phòng khám pratama, hành nghề độc lập) cung cấp chăm sóc ban đầu; tầng tiếp theo (bệnh viện, phòng khám utama…) cung cấp dịch vụ chuyên khoa.",
+      "citation": "[ID-01, Pasal 167–168]",
+      "source_ids": [
+        "ID-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "ID-C07",
+      "pillar": "kcb",
+      "text_vi": "Nhân viên y tế phải có STR (đăng ký, giá trị suốt đời, do Konsil cấp thay mặt Bộ trưởng) và với nghề quy định phải có SIP do huyện/thành phố cấp, hiệu lực 5 năm.",
+      "citation": "[ID-01, Pasal 260, 263, 264]",
+      "source_ids": [
+        "ID-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": "MK 182/PUU-XXII/2024 đã diễn giải lại vị trí của Konsil (ID-03)."
+    },
+    {
+      "claim_id": "ID-C08",
+      "pillar": "kcb",
+      "text_vi": "Người bệnh có quyền được thông tin, đồng ý/từ chối điều trị, tiếp cận hồ sơ bệnh án và xin ý kiến bác sĩ khác.",
+      "citation": "[ID-01, Pasal 276]",
+      "source_ids": [
+        "ID-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "ID-C09",
+      "pillar": "kcb",
+      "text_vi": "Chuyển tuyến dựa trên nhu cầu y khoa và năng lực cơ sở, gồm chuyển dọc, ngang và chuyển ngược, kết nối hệ thống thông tin y tế quốc gia.",
+      "citation": "[ID-01, Pasal 39]",
+      "source_ids": [
+        "ID-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "ID-C10",
+      "pillar": "bhyt",
+      "text_vi": "Bảo hiểm y tế (jaminan kesehatan) bắt buộc với toàn dân, do cơ quan an sinh xã hội về y tế (BPJS Kesehatan) thực hiện; người muốn quyền lợi thêm có thể mua bảo hiểm bổ sung.",
+      "citation": "[ID-01, Pasal 411 ayat (1)–(5)]; [ID-09, Pasal 6 ayat (1)]",
+      "source_ids": [
+        "ID-01",
+        "ID-09"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "ID-C11",
+      "pillar": "bhyt",
+      "text_vi": "JKN vận hành theo nguyên tắc bảo hiểm xã hội và công bằng; Nhà nước đóng phí cho người nghèo và người không có khả năng.",
+      "citation": "[ID-08, Pasal 17 ayat (4); Pasal 19 ayat (1)]",
+      "source_ids": [
+        "ID-08"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Trích theo văn bản gốc 2004; nội dung sửa đổi của Cipta Kerja chưa đối chiếu."
+    },
+    {
+      "claim_id": "ID-C12",
+      "pillar": "bhyt",
+      "text_vi": "Người tham gia gồm PBI (người nghèo/không có khả năng, do Bộ Xã hội xác định) và không PBI: người làm công ăn lương (PPU), lao động tự do (PBPU), người không làm việc (BP).",
+      "citation": "[ID-04, Pasal 2–4]",
+      "source_ids": [
+        "ID-04",
+        "ID-05"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Pasal 2–4 không thuộc danh mục sửa của Perpres 59/2024; chưa loại trừ sửa đổi năm 2019/2020."
+    },
+    {
+      "claim_id": "ID-C13",
+      "pillar": "bhyt",
+      "text_vi": "Mức đóng: PBI 42.000 Rp/người/tháng do Trung ương trả; PPU 5% lương (chủ 4%, người lao động 1%), trần lương tính phí 12 triệu Rp.",
+      "citation": "[ID-07, Pasal 29, 30]; [ID-06, Pasal 32 ayat (1)]",
+      "source_ids": [
+        "ID-07",
+        "ID-06"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Perpres 59/2024 yêu cầu ấn định lại mức đóng gắn KRIS (hạn 1/7/2025); chưa tìm thấy văn bản mới."
+    },
+    {
+      "claim_id": "ID-C14",
+      "pillar": "bhyt",
+      "text_vi": "PBPU/BP tự đóng theo hạng: I 150.000, II 100.000, III 42.000 Rp/tháng (hạng III từ 2021: người tham gia 35.000, Nhà nước hỗ trợ 7.000).",
+      "citation": "[ID-07, Pasal 34]",
+      "source_ids": [
+        "ID-07"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Mức theo hạng phòng có thể thay đổi khi KRIS và mức đóng mới được ấn định."
+    },
+    {
+      "claim_id": "ID-C15",
+      "pillar": "bhyt",
+      "text_vi": "Khám chữa bệnh JKN theo tuyến, bắt đầu từ FKTP nơi đăng ký (trừ cấp cứu); FKTP phải chuyển lên FKRTL theo hệ thống chuyển tuyến; FKRTL chuyển ngược về FKTP.",
+      "citation": "[ID-04, Pasal 55 ayat (1), (4), (6)]",
+      "source_ids": [
+        "ID-04"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Pasal 55 không nằm trong danh mục sửa của Perpres 59/2024; chưa kiểm tra đủ Perpres 64/2020."
+    },
+    {
+      "claim_id": "ID-C16",
+      "pillar": "bhyt",
+      "text_vi": "Người tham gia được chọn FKTP khi đăng ký; với PBI, lần đầu BPJS Kesehatan có thể chỉ định FKTP theo nơi cư trú.",
+      "citation": "[ID-06, Pasal 6A]",
+      "source_ids": [
+        "ID-06"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "ID-C17",
+      "pillar": "bhyt",
+      "text_vi": "BPJS trả FKTP theo định suất (kapitasi) và/hoặc theo yêu cầu thanh toán; trả FKRTL theo INA-CBG và/hoặc ngoài INA-CBG; giá chuẩn do Bộ trưởng Y tế ấn định.",
+      "citation": "[ID-06, Pasal 69, 71]",
+      "source_ids": [
+        "ID-06",
+        "ID-04"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "ID-C18",
+      "pillar": "bhyt",
+      "text_vi": "Cơ sở y tế công đủ điều kiện bắt buộc ký hợp đồng với BPJS; cơ sở tư đủ điều kiện được phép ký (hợp đồng bằng văn bản); cơ sở đã ký không được thu thêm của người bệnh trong phạm vi quyền lợi.",
+      "citation": "[ID-04, Pasal 67 ayat (2)–(4); Pasal 68 ayat (1)]",
+      "source_ids": [
+        "ID-04",
+        "ID-09"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Điều kiện cụ thể do Peraturan Menteri quy định – chưa đọc."
+    },
+    {
+      "claim_id": "ID-C19",
+      "pillar": "bhyt",
+      "text_vi": "Dịch vụ tại cơ sở không ký hợp đồng với BPJS không được chi trả, trừ cấp cứu; cấp cứu được nhận tại mọi cơ sở.",
+      "citation": "[ID-06, Pasal 52 ayat (1) huruf b]; [ID-04, Pasal 63 ayat (1)]",
+      "source_ids": [
+        "ID-06",
+        "ID-04"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "ID-C20",
+      "pillar": "bhyt",
+      "text_vi": "Perpres 59/2024 đưa vào Phòng nội trú tiêu chuẩn (KRIS) với 12 tiêu chí; bệnh viện ký với BPJS phải áp dụng toàn bộ chậm nhất 30/6/2025.",
+      "citation": "[ID-06, Pasal 46A, Pasal 103B ayat (1)]",
+      "source_ids": [
+        "ID-06"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": "Chưa tìm thấy văn bản ấn định quyền lợi, giá, mức đóng mới theo Pasal 103B(8); dự thảo Perpres mới đang trình (ID-13)."
+    },
+    {
+      "claim_id": "ID-C21",
+      "pillar": "benh_man_tinh",
+      "text_vi": "Quyền lợi dự phòng JKN gồm nâng cao sức khỏe cho người bệnh mạn tính và sàng lọc tại FKTP (đái tháo đường, tăng huyết áp, bệnh tim thiếu máu cục bộ, đột quỵ, COPD…).",
+      "citation": "[ID-06, Pasal 48 ayat (1) huruf e, ayat (9)–(10)]",
+      "source_ids": [
+        "ID-06"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": "Chi tiết do Peraturan BPJS Kesehatan quy định – chưa đọc."
+    },
+    {
+      "claim_id": "ID-C22",
+      "pillar": "benh_man_tinh",
+      "text_vi": "Cơ sở y tế được cung cấp telekesehatan/telemedicine (giữa các cơ sở và với người dân), do nhân viên có giấy phép hành nghề thực hiện.",
+      "citation": "[ID-01, Pasal 172]",
+      "source_ids": [
+        "ID-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    }
+  ],
+  "profile": {
+    "nen_tang": {
+      "headline_vi": "Luật Y tế số 17/2023 (UU 17/2023 tentang Kesehatan)",
+      "scope_vi": "Luật tổng hợp thay 11 luật chuyên ngành: quyền – nghĩa vụ, trách nhiệm Trung ương/địa phương, dịch vụ, cơ sở và nhân lực y tế, tài chính y tế, bảo hiểm y tế bắt buộc.",
+      "authority_vi": "Bộ Y tế (Kementerian Kesehatan); Konsil (trực thuộc Tổng thống theo MK 182/PUU-XXII/2024); chính quyền địa phương.",
+      "version_vi": "Có hiệu lực 08/08/2023, chưa bị sửa đổi; 3 phán quyết MK (03/01/2025, 30/01/2026) diễn giải có điều kiện một số điều. Văn bản hướng dẫn: PP 28/2024; Perpres 13/2026 thay Perpres 72/2012.",
+      "source_ids": [
+        "ID-01",
+        "ID-02",
+        "ID-03",
+        "ID-10",
+        "ID-11",
+        "ID-12"
+      ],
+      "claim_ids": [
+        "ID-C01",
+        "ID-C02",
+        "ID-C03",
+        "ID-C04"
+      ]
+    },
+    "kcb": {
+      "headline_vi": "UU 17/2023 + PP 28/2024",
+      "regulators_vi": "Bộ Y tế; Konsil (đăng ký STR); huyện/thành phố (cấp SIP, giấy phép cơ sở theo thẩm quyền).",
+      "facility_licensing_vi": "Mọi cơ sở phải có perizinan berusaha của Trung ương hoặc địa phương (Pasal 165(5)); cơ sở do Nhà nước, địa phương, tư nhân vận hành.",
+      "patient_rights_referral_vi": "Quyền người bệnh tại Pasal 276; chuyển tuyến dọc/ngang/ngược tại Pasal 39; trong JKN khám theo tuyến từ FKTP (Perpres 82/2018 Pasal 55).",
+      "source_ids": [
+        "ID-01",
+        "ID-02",
+        "ID-10",
+        "ID-11",
+        "ID-04"
+      ],
+      "claim_ids": [
+        "ID-C05",
+        "ID-C06",
+        "ID-C07",
+        "ID-C08",
+        "ID-C09",
+        "ID-C15"
+      ]
+    },
+    "bhyt": {
+      "headline_vi": "JKN: UU 40/2004 (SJSN) + UU 24/2011 (BPJS) + Perpres 82/2018 (sửa 2019, 2020, 2024)",
+      "model_vi": "Bảo hiểm y tế xã hội bắt buộc toàn dân, một quỹ do BPJS Kesehatan quản lý; Nhà nước đóng thay cho người nghèo (PBI).",
+      "source_ids": [
+        "ID-08",
+        "ID-09",
+        "ID-04",
+        "ID-06",
+        "ID-07",
+        "ID-05",
+        "ID-13"
+      ],
+      "claim_ids": [
+        "ID-C10",
+        "ID-C11",
+        "ID-C12",
+        "ID-C13",
+        "ID-C14",
+        "ID-C16",
+        "ID-C17",
+        "ID-C18",
+        "ID-C19",
+        "ID-C20"
+      ]
+    },
+    "benh_man_tinh": {
+      "status_vi": "Có căn cứ: quyền lợi nâng cao sức khỏe cho người bệnh mạn tính và sàng lọc bệnh không lây tại FKTP (Perpres 82/2018 sửa bởi 59/2024, Pasal 48); telemedicine (UU 17/2023 Pasal 172).",
+      "source_ids": [
+        "ID-06",
+        "ID-01"
+      ],
+      "claim_ids": [
+        "ID-C21",
+        "ID-C22"
+      ]
+    },
+    "money_flow": {
+      "funding_sources_vi": [
+        "Ngân sách Trung ương (APBN) đóng cho PBI và hỗ trợ một phần PBPU/BP hạng III",
+        "Ngân sách địa phương (APBD) đóng cho người do địa phương đăng ký và góp cho PBI",
+        "Người sử dụng lao động và người lao động (5% lương)",
+        "PBPU/BP tự đóng theo hạng"
+      ],
+      "pools_payers_vi": [
+        "Quỹ an sinh xã hội y tế do BPJS Kesehatan quản lý (bên mua dịch vụ duy nhất của JKN)"
+      ],
+      "providers_vi": [
+        "FKTP: Puskesmas, phòng khám pratama, hành nghề độc lập – trả định suất và/hoặc theo yêu cầu",
+        "FKRTL: bệnh viện, phòng khám utama – trả INA-CBG và/hoặc ngoài INA-CBG",
+        "Cơ sở công đủ điều kiện bắt buộc ký hợp đồng; cơ sở tư được phép ký"
+      ],
+      "patient_vi": "Đăng ký FKTP, khám theo tuyến; không phải trả thêm tại cơ sở đã ký hợp đồng trong phạm vi quyền lợi; có thể có urun biaya với dịch vụ dễ lạm dụng và tự trả chênh lệch khi nâng hạng (trừ PBI).",
+      "basis_note_vi": "Mô hình tóm lược dựa trên [ID-01 Pasal 409, 411], [ID-08 Pasal 17, 19, 24], [ID-09 Pasal 6, 11], [ID-04 Pasal 55, 67, 68], [ID-06 Pasal 71], [ID-07 Pasal 29, 30, 34].",
+      "source_ids": [
+        "ID-01",
+        "ID-08",
+        "ID-09",
+        "ID-04",
+        "ID-06",
+        "ID-07"
+      ]
+    }
+  },
+  "matrix": {
+    "nen_tang": {
+      "label_vi": "UU 17/2023 tentang Kesehatan",
+      "year": "2023",
+      "source_ids": [
+        "ID-01"
+      ]
+    },
+    "kcb": {
+      "label_vi": "UU 17/2023 + PP 28/2024",
+      "year": "2023",
+      "source_ids": [
+        "ID-01",
+        "ID-02"
+      ]
+    },
+    "bhyt": {
+      "label_vi": "UU 40/2004, UU 24/2011, Perpres 82/2018 (sửa đến 59/2024)",
+      "year": "2004",
+      "source_ids": [
+        "ID-08",
+        "ID-09",
+        "ID-04",
+        "ID-06"
+      ]
+    }
+  },
+  "schemes": [
+    {
+      "scheme": "JKN (Jaminan Kesehatan Nasional)",
+      "financing_model_vi": "Bảo hiểm y tế xã hội bắt buộc toàn dân, theo nguyên tắc bảo hiểm xã hội và công bằng",
+      "payer": "BPJS Kesehatan",
+      "funding_source_vi": "Phí đóng của người lao động/chủ sử dụng (5% lương: 4% + 1%), người tự đóng (PBPU/BP), Nhà nước đóng cho PBI (APBN) và địa phương (APBD)",
+      "eligible_population_vi": "Mọi cư dân Indonesia, kể cả người nước ngoài làm việc ≥6 tháng; nhóm PBI và không PBI (PPU, PBPU, BP)",
+      "benefits_vi": "Dịch vụ cá nhân dự phòng, chữa bệnh, phục hồi gồm thuốc, vật tư theo nhu cầu y tế cơ bản; ngoại trú và nội trú tầng 1 và tầng chuyên khoa; nội trú theo KRIS; danh mục loại trừ tại Pasal 52",
+      "outpatient_access_vi": "Đăng ký FKTP (gatekeeper), khám theo tuyến; chuyển FKRTL khi cần; cấp cứu tại mọi cơ sở",
+      "payment_method_vi": "FKTP: kapitasi và/hoặc yêu cầu thanh toán ngoài định suất; FKRTL: INA-CBG và/hoặc ngoài INA-CBG; giá chuẩn do Bộ trưởng Y tế ấn định",
+      "provider_contracting_vi": "Cơ sở công đủ điều kiện bắt buộc ký; cơ sở tư đủ điều kiện được phép ký hợp đồng bằng văn bản với BPJS; điều kiện do Peraturan Menteri quy định; không được thu thêm trong phạm vi quyền lợi",
+      "legal_basis_source_ids": [
+        "ID-08",
+        "ID-09",
+        "ID-01",
+        "ID-04",
+        "ID-06",
+        "ID-07"
+      ],
+      "claim_source_ids": [],
+      "verification_grade": "B",
+      "claim_ids": [
+        "ID-C10",
+        "ID-C11",
+        "ID-C12",
+        "ID-C13",
+        "ID-C14",
+        "ID-C15",
+        "ID-C16",
+        "ID-C17",
+        "ID-C18",
+        "ID-C19",
+        "ID-C20"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2004-10-19",
+      "event_vi": "Ban hành và có hiệu lực UU 40/2004 về SJSN",
+      "event_type": "ban hành",
+      "source_id": "ID-08",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2011-11-25",
+      "event_vi": "Ban hành UU 24/2011 thành lập BPJS Kesehatan và BPJS Ketenagakerjaan",
+      "event_type": "ban hành",
+      "source_id": "ID-09",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2018-09-18",
+      "event_vi": "Perpres 82/2018 về Jaminan Kesehatan có hiệu lực, thay Perpres 12/2013",
+      "event_type": "có hiệu lực",
+      "source_id": "ID-04",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2023-08-08",
+      "event_vi": "UU 17/2023 về Y tế có hiệu lực, bãi bỏ 11 luật",
+      "event_type": "có hiệu lực",
+      "source_id": "ID-01",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2024-05-08",
+      "event_vi": "Perpres 59/2024 sửa lần ba Perpres 82/2018 (KRIS, thanh toán, quyền lợi)",
+      "event_type": "sửa đổi",
+      "source_id": "ID-06",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2024-07-26",
+      "event_vi": "PP 28/2024 hướng dẫn UU 17/2023 có hiệu lực, bãi bỏ 31 PP/Perpres",
+      "event_type": "có hiệu lực",
+      "source_id": "ID-02",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2025-01-03",
+      "event_vi": "MK tuyên phán quyết 49/PUU-XXII/2024 về Pasal 212(2) UU 17/2023",
+      "event_type": "phán quyết",
+      "source_id": "ID-11",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2025-06-30",
+      "event_vi": "Hạn áp dụng toàn bộ KRIS ở bệnh viện ký hợp đồng với BPJS (Pasal 103B)",
+      "event_type": "có hiệu lực",
+      "source_id": "ID-06",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2026-01-22",
+      "event_vi": "Permensos 3/2026 về thay đổi dữ liệu PBI có hiệu lực",
+      "event_type": "có hiệu lực",
+      "source_id": "ID-05",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2026-01-30",
+      "event_vi": "MK tuyên phán quyết 182/PUU-XXII/2024 và 111/PUU-XXII/2024 về Konsil, Kolegium, tổ chức nghề nghiệp",
+      "event_type": "phán quyết",
+      "source_id": "ID-03",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2026-03-11",
+      "event_vi": "Perpres 13/2026 về Quản trị y tế có hiệu lực, bãi bỏ Perpres 72/2012 (SKN)",
+      "event_type": "có hiệu lực",
+      "source_id": "ID-12",
+      "in_force_at_lock": true
+    }
+  ],
+  "recent_changes": [
+    {
+      "date": "2026-01-30",
+      "change_vi": "Phán quyết MK 182/PUU-XXII/2024 và 111/PUU-XXII/2024: Konsil trực thuộc Tổng thống, độc lập; Kolegium là thành viên Konsil; lập wadah tunggal tổ chức nghề nghiệp trong 1 năm; vô hiệu một cụm từ Pasal 421(2)b.",
+      "status": "đang hiệu lực",
+      "source_ids": [
+        "ID-03",
+        "ID-10",
+        "ID-01"
+      ],
+      "verification_grade": "B"
+    },
+    {
+      "date": "2026-03-11",
+      "change_vi": "Perpres 13/2026 về Quản trị y tế thay Perpres 72/2012 về Hệ thống y tế quốc gia.",
+      "status": "đang hiệu lực",
+      "source_ids": [
+        "ID-12"
+      ],
+      "verification_grade": "B"
+    },
+    {
+      "date": "2026-01-22",
+      "change_vi": "Permensos 3/2026 thay Permensos 21/2019 về thay đổi dữ liệu PBI (dựa trên DTSEN).",
+      "status": "đang hiệu lực",
+      "source_ids": [
+        "ID-05"
+      ],
+      "verification_grade": "B"
+    },
+    {
+      "date": "2026-02-20",
+      "change_vi": "Dự thảo Perpres Jaminan Kesehatan mới (KRIS, iuran, kerja sama fasilitas) đang hài hòa hóa/trình ký – chưa ban hành tại mốc rà soát.",
+      "status": "chưa hiệu lực",
+      "source_ids": [
+        "ID-13"
+      ],
+      "verification_grade": "C"
+    }
+  ],
+  "review_log": {
+    "changes_vs_seed_vi": [
+      "Seed ID-01 xác nhận: bản tiếng Indonesia trên JDIH BPK (Berlaku, không có 'Diubah dengan'); đọc toàn văn từ jdih.kemkes.go.id/storage/documents/pdfs/2023uu017.pdf.",
+      "Seed ID-02 xác nhận qua hồ sơ JDIH BPK (Berlaku, bãi bỏ 31 văn bản); chưa đọc toàn văn.",
+      "Seed ID-03 xác nhận: tuyên án 30/01/2026; bổ sung 2 phán quyết MK khác về UU 17/2023 (ID-10: 111/PUU-XXII/2024; ID-11: 49/PUU-XXII/2024).",
+      "Seed ID-04 xác nhận: Perpres 82/2018 sửa bởi 75/2019, 64/2020, 59/2024 (trang BPK). Bổ sung ID-06 (Perpres 59/2024) và ID-07 (Perpres 64/2020).",
+      "Seed ID-05 xác nhận (Permensos 3/2026, có hiệu lực 22/01/2026).",
+      "Bổ sung ID-08 (UU 40/2004, sửa bởi UU 11/2020, Perppu 2/2022, UU 6/2023 và UU 4/2023) và ID-09 (UU 24/2011, sửa bởi Cipta Kerja; MK 72/PUU-XVII/2019).",
+      "Bổ sung ID-12 (Perpres 13/2026) – phát hiện mới; ID-13 (tin DJPP về dự thảo Perpres JKN mới)."
+    ],
+    "inaccessible_urls": [
+      {
+        "url": "https://peraturan.bpk.go.id/Details/258028/uu-no-17-tahun-2023",
+        "error": "HTTP 403 với WebFetch/curl; đã đọc được nội dung trang qua công cụ Exa fetch (cùng URL chính thức)."
+      },
+      {
+        "url": "https://peraturan.go.id/id/perpres-no-59-tahun-2024",
+        "error": "Kết nối thất bại (curl timeout); không cần thiết vì đã có BPK và DJSN."
+      },
+      {
+        "url": "https://jdih.djsn.go.id/assets/file/peraturan%20presiden%20nomor%2059%20tahun%202024.pdf",
+        "error": "HTTP 403 với curl; đọc được qua Exa fetch."
+      }
+    ],
+    "unverified_vi": [
+      "Toàn văn các phán quyết MK (182, 111, 49/PUU-XXII/2024) chưa đọc; tóm tắt BPK của 182 thiếu mục 4. Phán quyết 156/PUU-XXII/2024 (xử chung phiên với 111 và 182) không có trên trang BPK – chưa xác minh kết quả.",
+      "Chưa có bản hợp nhất chính thức Perpres 82/2018; toàn văn Perpres 75/2019 và danh mục đầy đủ điều sửa bởi 64/2020 chưa đọc; ngày ban hành 75/2019 và 64/2020 chưa xác minh.",
+      "Mức đóng và quyền lợi gắn KRIS theo Pasal 103B(8) Perpres 59/2024 (hạn 1/7/2025) – chưa tìm thấy văn bản ấn định.",
+      "Nội dung sửa đổi của UU 6/2023 và UU 4/2023 đối với UU 40/2004/UU 24/2011 chưa đối chiếu.",
+      "Điều kiện cụ thể để cơ sở tư ký hợp đồng với BPJS (Peraturan Menteri Kesehatan) và cơ chế urun biaya hiện hành chưa đọc.",
+      "PP 28/2024 chưa đọc toàn văn (cấp phép cơ sở, telemedicine, tài chính)."
+    ],
+    "next_sources_vi": [
+      "Toàn văn putusan MK tại mkri.id (182, 111, 156/PUU-XXII/2024).",
+      "Trang hồ sơ BPK của Perpres 75/2019 và 64/2020; theo dõi Perpres Jaminan Kesehatan mới tại peraturan.bpk.go.id / jdih.setneg.go.id.",
+      "Permenkes về KRIS (Pasal 46A(3)) và về điều kiện kerja sama fasilitas kesehatan với BPJS.",
+      "PP 28/2024 phần Fasilitas Pelayanan Kesehatan và Pendanaan Kesehatan."
+    ]
+  }
+}

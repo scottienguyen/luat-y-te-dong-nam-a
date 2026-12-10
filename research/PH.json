@@ -1,0 +1,631 @@
+{
+  "country_code": "PH",
+  "country_name_vi": "Philippines",
+  "country_name_en": "Philippines",
+  "accessed_at": "2026-12-09",
+  "sources": [
+    {
+      "source_id": "PH-01",
+      "pillar": "nen_tang",
+      "official_title": "Republic Act No. 11223 — An Act Instituting Universal Health Care for All Filipinos, Prescribing Reforms in the Health Care System, and Appropriating Funds Therefor (Universal Health Care Act)",
+      "original_language": "en",
+      "title_vi": "Luật Cộng hòa số 11223 — Luật Chăm sóc sức khỏe toàn dân (UHC Act)",
+      "instrument_type": "Luật",
+      "instrument_number": "Republic Act No. 11223",
+      "issuing_authority": "Quốc hội Philippines (Congress lần thứ 17); Tổng thống Rodrigo Roa Duterte ký",
+      "issued_date": "2019-02-20",
+      "publication_date": null,
+      "effective_date": null,
+      "legal_status": "đang hiệu lực",
+      "version_date": "2019-02-20",
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Sec. 4(f), 4(o), 5, 6, 7, 8, 9, 10, 18, 19, 20, 37, 46",
+      "original_excerpt": "Section 5. Population Coverage. - Every Filipino citizen shall be automatically included into the NHIP, hereinafter referred to as the Program.",
+      "summary_vi": "Luật khung về chăm sóc sức khỏe toàn dân: tự động đưa mọi công dân vào Chương trình Bảo hiểm y tế quốc gia (NHIP), chia thành viên thành người đóng trực tiếp/gián tiếp, quy định bác sĩ chăm sóc ban đầu điều phối chuyển tuyến, hợp đồng mạng lưới cơ sở công/tư và nguồn tài chính.",
+      "source_type": "P1",
+      "official_url": "https://issuances-library.senate.gov.ph/legislative%2Bissuances/Republic%20Act%20No.%2011223",
+      "supporting_url": "https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Trang hồ sơ Senate LRB (tên, ngày phê chuẩn 20/02/2019, lịch sử lập pháp) và toàn văn trên Lawphil (Arellano Law Foundation) đã đọc; chưa xác nhận ngày đăng Công báo/ngày hiệu lực thực tế và chưa loại trừ được luật sửa đổi sau 2019.",
+      "translation_note_vi": "Tiếng Anh là ngôn ngữ chính thức của văn bản; bản tóm tắt tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": "Sec. 46: hiệu lực 15 ngày sau khi đăng Công báo hoặc báo phát hành toàn quốc — chưa tìm được ngày đăng. Tìm kiếm không thấy luật sửa đổi Sec. 10 (mức phí) đã ban hành; chỉ thấy các dự luật (SB 770 khóa 19, các HB khóa 20) — chưa xác minh trạng thái. Toàn văn đọc từ Lawphil (P3 về tư cách, nhưng là bản sao văn bản gốc); trang Senate chặn WebFetch (403), đọc được qua công cụ Exa."
+    },
+    {
+      "source_id": "PH-02",
+      "pillar": "bhyt",
+      "official_title": "The 2026 Omnibus Implementing Rules and Regulations of Republic Act (R.A.) No. 7875, as amended by R.A. No. 9241 and R.A. No. 10606 (National Health Insurance Act of 1995, as amended), and R.A. No. 11223 (Universal Health Care Act) — Volume I: Quasi-Judicial Powers and Functions (Annex A, PBR No. 3100, s. 2026)",
+      "original_language": "en",
+      "title_vi": "Quy tắc thi hành hợp nhất (Omnibus IRR) 2026 của RA 7875 (sửa đổi bởi RA 9241, RA 10606) và RA 11223 — Tập I: Thẩm quyền bán tư pháp",
+      "instrument_type": "Quy tắc thi hành (IRR)",
+      "instrument_number": "PhilHealth Board Resolution (PBR) No. 3100, s. 2026 — Annex A",
+      "issuing_authority": "Hội đồng quản trị PhilHealth (Philippine Health Insurance Corporation)",
+      "issued_date": null,
+      "publication_date": null,
+      "effective_date": null,
+      "legal_status": "chưa xác minh",
+      "version_date": null,
+      "amendments": [],
+      "repeals_or_replacements": [
+        "Rule XIV Sec. 5: bãi bỏ/sửa đổi mọi lệnh, nghị quyết, thông tư trái với Quy tắc này (không liệt kê cụ thể)"
+      ],
+      "relevant_court_decisions": [],
+      "article_reference": "Preliminary Provisions Sec. 1–5; Rule I Sec. 1; Rule XIV Sec. 5–6",
+      "original_excerpt": "These rules and regulations shall take effect fifteen (15) calendar days after its publication in a newspaper of general circulation and upon filing a copy thereof with the Office of the National Administrative Register (ONAR) of the UP Law Center.",
+      "summary_vi": "Tập I (63 trang) chỉ điều chỉnh thủ tục xử lý vụ việc hành chính đối với cơ sở y tế và thành viên (thẩm quyền bán tư pháp của PhilHealth); các tập khác về quyền lợi, công nhận, thanh toán chưa được ban hành trong tài liệu này.",
+      "source_type": "P2",
+      "official_url": "https://www.philhealth.gov.ph/about_us/2026-Omnibus-IRR.pdf",
+      "supporting_url": "https://www.philhealth.gov.ph/about_us/",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc toàn văn PDF chính thức trên website PhilHealth; PDF không ghi ngày ký PBR 3100, ngày đăng báo hay ngày nộp ONAR nên chưa xác định được ngày hiệu lực.",
+      "translation_note_vi": null,
+      "unresolved_issues": "Không tìm thấy ngày đăng báo/nộp ONAR của Tập I. Giải thích trong PDF: IRR được công bố theo từng tập, 'starting with Volume I'; các tập sau chưa thấy. Một bài báo địa phương (P3, 11/02/2026) cho biết Tập I đang tham vấn và dự kiến áp dụng tháng 4/2026 — không đủ để xác định hiệu lực. Quan hệ với UHC IRR 2019 (DOH–PhilHealth) chỉ được xử lý bằng điều khoản bãi bỏ chung."
+    },
+    {
+      "source_id": "PH-03",
+      "pillar": "bhyt",
+      "official_title": "Republic Act No. 7875 — An Act Instituting a National Health Insurance Program for All Filipinos and Establishing the Philippine Health Insurance Corporation for the Purpose (National Health Insurance Act of 1995)",
+      "original_language": "en",
+      "title_vi": "Luật Cộng hòa số 7875 — Luật Bảo hiểm y tế quốc gia 1995 (thành lập NHIP và PhilHealth)",
+      "instrument_type": "Luật",
+      "instrument_number": "Republic Act No. 7875",
+      "issuing_authority": "Quốc hội Philippines; Tổng thống Fidel V. Ramos ký",
+      "issued_date": null,
+      "publication_date": null,
+      "effective_date": null,
+      "legal_status": "đang hiệu lực",
+      "version_date": null,
+      "amendments": [
+        "Republic Act No. 9241 (phê chuẩn 10/02/2004)",
+        "Republic Act No. 10606 (phê chuẩn 19/06/2013) — đổi tên thành National Health Insurance Act of 2013",
+        "Republic Act No. 11223 (2019) — theo PH-02 'further reinforced'"
+      ],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Sec. 1",
+      "original_excerpt": "Section 1. Short Title. - This Act shall be known as the \"National Health Insurance Act of 1995.\"",
+      "summary_vi": "Luật gốc lập Chương trình Bảo hiểm y tế quốc gia và Tổng công ty Bảo hiểm y tế Philippines (PhilHealth) làm cơ quan chi trả.",
+      "source_type": "P1",
+      "official_url": "https://lawphil.net/statutes/repacts/ra1995/ra_7875_1995.html",
+      "supporting_url": "https://www.philhealth.gov.ph/about_us/",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đọc toàn văn bản gốc trên Lawphil; các luật sửa đổi RA 9241 và RA 10606 cũng đã mở. Chưa có bản hợp nhất chính thức; ngày phê chuẩn có mâu thuẫn trong bản Lawphil.",
+      "translation_note_vi": null,
+      "unresolved_issues": "Bản Lawphil mâu thuẫn nội tại: tiêu đề và dòng ký ghi 'Approved, JANUARY 21, 1995', nhưng ghi chú lập pháp ghi Thượng viện và Hạ viện thông qua lần cuối ngày 07/02/1995 — ngày phê chuẩn không thể trước ngày thông qua. Để issued_date = null; cần đối chiếu Official Gazette/Senate LRB."
+    },
+    {
+      "source_id": "PH-04",
+      "pillar": "bhyt",
+      "official_title": "Republic Act No. 10606 — An Act Amending Republic Act No. 7875, otherwise known as the \"National Health Insurance Act of 1995\", as amended, and for Other Purposes",
+      "original_language": "en",
+      "title_vi": "Luật Cộng hòa số 10606 — sửa đổi Luật Bảo hiểm y tế quốc gia (National Health Insurance Act of 2013)",
+      "instrument_type": "Luật",
+      "instrument_number": "Republic Act No. 10606",
+      "issuing_authority": "Quốc hội Philippines; Tổng thống Benigno S. Aquino III ký",
+      "issued_date": "2013-06-19",
+      "publication_date": null,
+      "effective_date": null,
+      "legal_status": "đang hiệu lực",
+      "version_date": "2013-06-19",
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Sec. 6 (Mandatory Coverage), Sec. 7 (Enrollment) của RA 7875 đã sửa đổi",
+      "original_excerpt": "SEC. 6. Mandatory Coverage.  All citizens of the Philippines shall be covered by the National Health Insurance Program.",
+      "summary_vi": "Sửa đổi RA 7875: bao phủ bắt buộc mọi công dân, phân loại đối tượng (khu vực chính thức, phi chính thức, người nghèo, được tài trợ, thành viên trọn đời) và điều kiện công nhận (accreditation) cơ sở y tế.",
+      "source_type": "P1",
+      "official_url": "https://lawphil.net/statutes/repacts/ra2013/ra_10606_2013.html",
+      "supporting_url": null,
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đọc toàn văn trên Lawphil; chưa đối chiếu Công báo và chưa có bản hợp nhất chính thức với RA 11223.",
+      "translation_note_vi": null,
+      "unresolved_issues": "Phân loại thành viên theo RA 10606 Sec. 7 đã được RA 11223 Sec. 8 'đơn giản hóa' thành 2 loại; chưa có bản hợp nhất chính thức để xác định chính xác phần nào còn áp dụng."
+    },
+    {
+      "source_id": "PH-05",
+      "pillar": "bhyt",
+      "official_title": "Republic Act No. 9241 — An Act Amending Republic Act No. 7875, otherwise known as \"An Act Instituting a National Health Insurance Program for All Filipinos and Establishing the Philippine Health Insurance Corporation for the Purpose\"",
+      "original_language": "en",
+      "title_vi": "Luật Cộng hòa số 9241 — sửa đổi RA 7875 (2004)",
+      "instrument_type": "Luật",
+      "instrument_number": "Republic Act No. 9241",
+      "issuing_authority": "Quốc hội Philippines; Tổng thống Gloria Macapagal-Arroyo ký",
+      "issued_date": "2004-02-10",
+      "publication_date": null,
+      "effective_date": null,
+      "legal_status": "đang hiệu lực",
+      "version_date": "2004-02-10",
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Sec. 1 (sửa Sec. 4 RA 7875 — định nghĩa)",
+      "original_excerpt": "Section 1. Section 4 of Republic Act No. 7875 is hereby amended to read as follows: \"SEC. 4. Definition of Terms.",
+      "summary_vi": "Luật sửa đổi lần đầu RA 7875, chủ yếu sửa định nghĩa và một số điều về thành viên/quyền lợi.",
+      "source_type": "P1",
+      "official_url": "https://lawphil.net/statutes/repacts/ra2004/ra_9241_2004.html",
+      "supporting_url": null,
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đọc toàn văn trên Lawphil; lịch sử hiệu lực chưa kiểm tra đầy đủ.",
+      "translation_note_vi": null,
+      "unresolved_issues": null
+    },
+    {
+      "source_id": "PH-06",
+      "pillar": "kcb",
+      "official_title": "Republic Act No. 2382 — The Medical Act of 1959",
+      "original_language": "en",
+      "title_vi": "Luật Cộng hòa số 2382 — Luật Hành nghề y 1959",
+      "instrument_type": "Luật",
+      "instrument_number": "Republic Act No. 2382",
+      "issuing_authority": "Quốc hội Philippines",
+      "issued_date": "1959-06-20",
+      "publication_date": null,
+      "effective_date": null,
+      "legal_status": "chưa xác minh",
+      "version_date": "1959-06-20",
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Sec. 1, 8, 10",
+      "original_excerpt": "Section 8. Prerequisite to the practice of medicine. No person shall engage in the practice of medicine in the Philippines unless he is at least twenty-one years of age, has satisfactorily passed the corresponding Board Examination, and is a holder of a valid Certificate of Registration",
+      "summary_vi": "Điều chỉnh đào tạo y khoa, thi đăng ký bác sĩ và giám sát hành nghề y; hành nghề phải qua kỳ thi Hội đồng và có chứng chỉ đăng ký còn hiệu lực.",
+      "source_type": "P1",
+      "official_url": "https://lawphil.net/statutes/repacts/ra1959/ra_2382_1959.html",
+      "supporting_url": null,
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đọc văn bản gốc 1959 trên Lawphil; chưa kiểm tra các luật sửa đổi và chưa xác định cơ quan cấp phép hiện hành (Board of Medical Examiners trong văn bản gốc).",
+      "translation_note_vi": null,
+      "unresolved_issues": "Văn bản đọc được là bản gốc; chưa kiểm tra các luật sửa đổi sau 1959 và việc chuyển thẩm quyền sang Professional Regulation Commission/Board of Medicine — cần tra trước khi ghi 'đang hiệu lực'."
+    },
+    {
+      "source_id": "PH-07",
+      "pillar": "kcb",
+      "official_title": "Republic Act No. 4226 — An Act Requiring the Licensure of All Hospitals in the Philippines and Authorizing the Bureau of Medical Services to Serve as the Licensing Agency (Hospital Licensure Act)",
+      "original_language": "en",
+      "title_vi": "Luật Cộng hòa số 4226 — Luật Cấp phép bệnh viện (1965)",
+      "instrument_type": "Luật",
+      "instrument_number": "Republic Act No. 4226",
+      "issuing_authority": "Quốc hội Philippines",
+      "issued_date": "1965-06-19",
+      "publication_date": null,
+      "effective_date": "1965-06-19",
+      "legal_status": "chưa xác minh",
+      "version_date": "1965-06-19",
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Sec. 1, 3, 4, 5, 20",
+      "original_excerpt": "Section 4. Registration and license. No hospital shall operate or be opened to the public unless it shall have been registered and a license for its operation obtained from the licensing agency provided in this Act.",
+      "summary_vi": "Mọi bệnh viện công hoặc tư phải có giấy phép xây dựng và đăng ký, giấy phép hoạt động trước khi mở cửa; cơ quan cấp phép theo văn bản gốc là Bureau of Medical Services (DOH).",
+      "source_type": "P1",
+      "official_url": "https://lawphil.net/statutes/repacts/ra1965/ra_4226_1965.html",
+      "supporting_url": null,
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đọc toàn văn bản gốc (Sec. 20: hiệu lực khi phê chuẩn); chưa kiểm tra sửa đổi và cơ quan cấp phép hiện nay.",
+      "translation_note_vi": null,
+      "unresolved_issues": "Cơ quan cấp phép hiện hành (sau tái cơ cấu DOH) và quy định cấp phép phòng khám/cơ sở chăm sóc ban đầu (RA 11223 Sec. 6(d) giao DOH ban hành) chưa được xác minh."
+    },
+    {
+      "source_id": "PH-08",
+      "pillar": "benh_man_tinh",
+      "official_title": "PhilHealth Circular No. 2026-0025 — Yaman ng Kalusugan Program (YAKAP) Primary Care Benefit Package",
+      "original_language": "en",
+      "title_vi": "Thông tư PhilHealth số 2026-0025 — Gói quyền lợi chăm sóc ban đầu YAKAP",
+      "instrument_type": "Thông tư/Quy định bộ",
+      "instrument_number": "PhilHealth Circular No. 2026-0025",
+      "issuing_authority": "PhilHealth (ký: Q. Chủ tịch kiêm TGĐ); căn cứ PBR No. 3174, s. 2026",
+      "issued_date": null,
+      "publication_date": "2026-12-05",
+      "effective_date": "2027-01-01",
+      "legal_status": "chưa hiệu lực",
+      "version_date": null,
+      "amendments": [],
+      "repeals_or_replacements": [
+        "Bãi bỏ PhilHealth Circular No. 2024-0013; sửa đổi PC No. 2025-0017 và Annex A của PC No. 2020-0021 (Mục IX)"
+      ],
+      "relevant_court_decisions": [],
+      "article_reference": "Mục I, V.A.1–7, V.B.5, VII, IX, X",
+      "original_excerpt": "Payment by PhilHealth to YAKAP Clinics shall be through capitation of PHP 1,700.00 and linked to performance in delivering and achieving defined primary care service and health outcomes",
+      "summary_vi": "Gói chăm sóc ban đầu YAKAP (kế thừa Konsulta 2020): người thụ hưởng được gắn/đăng ký với một phòng khám YAKAP; PhilHealth trả theo định suất gắn với kết quả; phòng khám công không thu đồng chi trả, phòng khám tư thu tối đa 900 PHP/năm.",
+      "source_type": "P2",
+      "official_url": "https://www.philhealth.gov.ph/circulars/2026/PC2026-0025.pdf",
+      "supporting_url": "https://www.philhealth.gov.ph/circulars/2026/",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đọc PDF scan (OCR) chính thức; ngày đăng báo (Manila Times 05/12/2026) lấy từ trang danh mục thông tư PhilHealth; ngày hiệu lực ghi trong Mục X.",
+      "translation_note_vi": null,
+      "unresolved_issues": "Chưa hiệu lực tại mốc 09/12/2026 (hiệu lực 01/01/2027). Quy định đang áp dụng tại mốc là PC 2024-0013 và PC 2025-0017 — chưa mở đọc. Bản PDF là bản scan, OCR có lỗi; ngày ký để trống trong bản OCR."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "PH-C01",
+      "pillar": "nen_tang",
+      "text_vi": "Mọi công dân Philippines được tự động đưa vào Chương trình Bảo hiểm y tế quốc gia (NHIP).",
+      "citation": "[PH-01, Sec. 5]",
+      "source_ids": [
+        "PH-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "PH-C02",
+      "pillar": "bhyt",
+      "text_vi": "Thành viên chia 2 loại: người đóng trực tiếp (có khả năng đóng phí: người làm công, tự doanh, lao động di cư…) và người đóng gián tiếp (phí do ngân sách nhà nước trợ cấp).",
+      "citation": "[PH-01, Sec. 4(f), 4(o), 8]",
+      "source_ids": [
+        "PH-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "PH-C03",
+      "pillar": "kcb",
+      "text_vi": "Mỗi người dân phải đăng ký với một cơ sở chăm sóc ban đầu công hoặc tư; trừ cấp cứu, việc tiếp cận tuyến cao hơn do cơ sở ban đầu điều phối.",
+      "citation": "[PH-01, Sec. 6(c), 6(d)]",
+      "source_ids": [
+        "PH-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Luật dùng 'shall endeavor' cho hệ thống chăm sóc ban đầu; mức độ triển khai thực tế chưa xác minh."
+    },
+    {
+      "claim_id": "PH-C04",
+      "pillar": "bhyt",
+      "text_vi": "PhilHealth ký hợp đồng với mạng lưới cơ sở công, tư hoặc hỗn hợp cho dịch vụ cá nhân; bệnh viện tuyến cuối có thể được ký hợp đồng riêng.",
+      "citation": "[PH-01, Sec. 18(a)]",
+      "source_ids": [
+        "PH-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Văn bản dùng 'shall endeavor to contract'."
+    },
+    {
+      "claim_id": "PH-C05",
+      "pillar": "bhyt",
+      "text_vi": "Dịch vụ y tế dự phòng cộng đồng do ngân sách qua Bộ Y tế chi trả, miễn phí tại nơi cung cấp; dịch vụ cá nhân chủ yếu tài trợ qua cơ chế trả trước (BHYT xã hội, BH tư, HMO).",
+      "citation": "[PH-01, Sec. 7]",
+      "source_ids": [
+        "PH-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "PH-C06",
+      "pillar": "bhyt",
+      "text_vi": "Không thu đồng chi trả cho dịch vụ ở phòng thường (ward); thiếu đóng phí không làm mất quyền hưởng.",
+      "citation": "[PH-01, Sec. 9]",
+      "source_ids": [
+        "PH-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "PH-C07",
+      "pillar": "bhyt",
+      "text_vi": "Nguồn tài chính UHC gồm: toàn bộ thuế 'sin tax' tăng thêm theo RA 10351, 50% phần NN từ PAGCOR, 40% Quỹ từ thiện PCSO, phí bảo hiểm, ngân sách DOH.",
+      "citation": "[PH-01, Sec. 37]",
+      "source_ids": [
+        "PH-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Chỉ trích các khoản (a)–(c) đã đọc; danh sách đầy đủ xem Sec. 37."
+    },
+    {
+      "claim_id": "PH-C08",
+      "pillar": "kcb",
+      "text_vi": "Không ai được hành nghề y nếu chưa đỗ kỳ thi Hội đồng và chưa có chứng chỉ đăng ký còn hiệu lực.",
+      "citation": "[PH-06, Sec. 8]",
+      "source_ids": [
+        "PH-06"
+      ],
+      "legal_status": "chưa xác minh",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Theo văn bản gốc 1959; chưa kiểm tra sửa đổi."
+    },
+    {
+      "claim_id": "PH-C09",
+      "pillar": "kcb",
+      "text_vi": "Mọi bệnh viện công hoặc tư phải đăng ký và có giấy phép hoạt động trước khi mở cửa phục vụ.",
+      "citation": "[PH-07, Sec. 3–4]",
+      "source_ids": [
+        "PH-07"
+      ],
+      "legal_status": "chưa xác minh",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Theo văn bản gốc 1965; cơ quan cấp phép hiện hành chưa xác minh."
+    },
+    {
+      "claim_id": "PH-C10",
+      "pillar": "bhyt",
+      "text_vi": "Omnibus IRR 2026 hiện mới có Tập I (thủ tục xử lý vi phạm của cơ sở y tế/thành viên); hiệu lực 15 ngày sau khi đăng báo và nộp ONAR — ngày cụ thể chưa xác minh.",
+      "citation": "[PH-02, Rule I Sec. 1; Rule XIV Sec. 6]",
+      "source_ids": [
+        "PH-02"
+      ],
+      "legal_status": "chưa xác minh",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Không tìm thấy ngày đăng báo/nộp ONAR."
+    },
+    {
+      "claim_id": "PH-C11",
+      "pillar": "benh_man_tinh",
+      "text_vi": "Gói chăm sóc ban đầu YAKAP mới (PC 2026-0025): định suất 1.700 PHP/năm gắn kết quả; phòng khám tư thu đồng chi trả tối đa 900 PHP/năm; hiệu lực 01/01/2027.",
+      "citation": "[PH-08, Mục V.A.4, X]",
+      "source_ids": [
+        "PH-08"
+      ],
+      "legal_status": "chưa hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Chưa hiệu lực tại mốc 09/12/2026; quy định hiện hành (PC 2024-0013, PC 2025-0017) chưa đọc."
+    },
+    {
+      "claim_id": "PH-C12",
+      "pillar": "bhyt",
+      "text_vi": "Luật UHC giao PhilHealth triển khai quyền lợi ngoại trú toàn diện (gồm thuốc ngoại trú) trong 2 năm kể từ khi luật có hiệu lực.",
+      "citation": "[PH-01, Sec. 6(b)]",
+      "source_ids": [
+        "PH-01"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Đây là nghĩa vụ theo luật, không phải xác nhận mức độ đã triển khai."
+    }
+  ],
+  "profile": {
+    "nen_tang": {
+      "headline_vi": "Luật Chăm sóc sức khỏe toàn dân — RA 11223 (2019)",
+      "scope_vi": "Luật khung cải cách hệ thống y tế: bao phủ dân số tự động vào NHIP, phân định dịch vụ dự phòng cộng đồng (ngân sách) và dịch vụ cá nhân (trả trước), hệ thống y tế tỉnh/thành và Quỹ Y tế đặc biệt.",
+      "authority_vi": "Bộ Y tế (DOH), PhilHealth, chính quyền địa phương (LGU) — Ban Y tế tỉnh/thành quản lý Quỹ Y tế đặc biệt (Sec. 19–20).",
+      "version_vi": "Văn bản phê chuẩn 20/02/2019; hiệu lực 15 ngày sau đăng Công báo (ngày đăng chưa xác minh); chưa tìm thấy luật sửa đổi đã ban hành.",
+      "source_ids": [
+        "PH-01"
+      ],
+      "claim_ids": [
+        "PH-C01",
+        "PH-C05"
+      ]
+    },
+    "kcb": {
+      "headline_vi": "Medical Act 1959 (RA 2382) & Hospital Licensure Act 1965 (RA 4226)",
+      "regulators_vi": "Hành nghề: Board of Medical Examiners theo văn bản gốc RA 2382 (cơ quan hiện hành chưa xác minh); cấp phép bệnh viện: Bureau of Medical Services/DOH theo văn bản gốc RA 4226.",
+      "facility_licensing_vi": "Bệnh viện công và tư phải có giấy phép xây dựng, đăng ký và giấy phép hoạt động [PH-07, Sec. 3–4]; DOH ban hành hướng dẫn cấp phép cơ sở chăm sóc ban đầu [PH-01, Sec. 6(d)] — văn bản cụ thể chưa xác minh.",
+      "patient_rights_referral_vi": "Đăng ký bắt buộc với cơ sở chăm sóc ban đầu công/tư; cơ sở ban đầu điều phối chuyển tuyến trừ cấp cứu [PH-01, Sec. 6(c)–(d)]. Luật quyền người bệnh riêng: Chưa xác minh.",
+      "source_ids": [
+        "PH-01",
+        "PH-06",
+        "PH-07"
+      ],
+      "claim_ids": [
+        "PH-C03",
+        "PH-C08",
+        "PH-C09"
+      ]
+    },
+    "bhyt": {
+      "headline_vi": "NHIP do PhilHealth quản lý — RA 7875 sửa đổi bởi RA 9241, RA 10606, củng cố bởi RA 11223",
+      "model_vi": "Bảo hiểm y tế xã hội bắt buộc toàn dân (một cơ quan chi trả) + ngân sách trợ cấp phí cho người đóng gián tiếp + ngân sách DOH cho dịch vụ dự phòng cộng đồng",
+      "source_ids": [
+        "PH-01",
+        "PH-02",
+        "PH-03",
+        "PH-04",
+        "PH-05"
+      ],
+      "claim_ids": [
+        "PH-C02",
+        "PH-C04",
+        "PH-C06",
+        "PH-C07",
+        "PH-C10",
+        "PH-C12"
+      ]
+    },
+    "benh_man_tinh": {
+      "status_vi": "Có căn cứ về chăm sóc ban đầu/điều phối: RA 11223 Sec. 6(b)–(d) (quyền lợi ngoại trú toàn diện, cơ sở ban đầu điều phối); PC 2026-0025 (YAKAP) quy định gói chăm sóc ban đầu, điều phối chăm sóc, khám từ xa bổ trợ — chưa hiệu lực đến 01/01/2027.",
+      "source_ids": [
+        "PH-01",
+        "PH-08"
+      ],
+      "claim_ids": [
+        "PH-C03",
+        "PH-C11",
+        "PH-C12"
+      ]
+    },
+    "money_flow": {
+      "funding_sources_vi": [
+        "Phí bảo hiểm của người đóng trực tiếp (người lao động, người sử dụng lao động, tự doanh) [PH-01, Sec. 10]",
+        "Ngân sách nhà nước trợ cấp phí cho người đóng gián tiếp qua Luật Ngân sách hằng năm (GAA) [PH-01, Sec. 10]",
+        "Thuế 'sin tax' tăng thêm, 50% phần NN từ PAGCOR, 40% Quỹ từ thiện PCSO [PH-01, Sec. 37]"
+      ],
+      "pools_payers_vi": [
+        "PhilHealth — quản lý NHIP (chi trả dịch vụ cá nhân) [PH-01, PH-03]",
+        "DOH — tài trợ dịch vụ dự phòng cộng đồng [PH-01, Sec. 7(a), 17]",
+        "Quỹ Y tế đặc biệt (Special Health Fund) cấp tỉnh/thành — gộp nguồn lực y tế địa phương [PH-01, Sec. 20]"
+      ],
+      "providers_vi": [
+        "Mạng lưới cơ sở y tế công, tư hoặc hỗn hợp ký hợp đồng với PhilHealth [PH-01, Sec. 18(a)]",
+        "Cơ sở chăm sóc ban đầu công/tư (phòng khám YAKAP theo PC 2026-0025, từ 2027) [PH-08]"
+      ],
+      "patient_vi": "Không đồng chi trả ở phòng thường; đồng chi trả cho tiện nghi do DOH/PhilHealth quy định [PH-01, Sec. 9]. YAKAP: phòng khám công 0đ, phòng khám tư tối đa 900 PHP/năm (từ 2027) [PH-08].",
+      "basis_note_vi": "Mô hình tóm lược dựa trên [PH-01, Sec. 7, 9, 10, 18, 20, 37], [PH-08]",
+      "source_ids": [
+        "PH-01",
+        "PH-03",
+        "PH-08"
+      ]
+    }
+  },
+  "matrix": {
+    "nen_tang": {
+      "label_vi": "RA 11223 — UHC Act",
+      "year": "2019",
+      "source_ids": [
+        "PH-01"
+      ]
+    },
+    "kcb": {
+      "label_vi": "RA 2382 Medical Act; RA 4226 Hospital Licensure Act",
+      "year": "1959/1965",
+      "source_ids": [
+        "PH-06",
+        "PH-07"
+      ]
+    },
+    "bhyt": {
+      "label_vi": "RA 7875 (sđ RA 9241, RA 10606) + RA 11223; Omnibus IRR 2026 (Tập I)",
+      "year": "1995/2004/2013/2019/2026",
+      "source_ids": [
+        "PH-03",
+        "PH-05",
+        "PH-04",
+        "PH-01",
+        "PH-02"
+      ]
+    }
+  },
+  "schemes": [
+    {
+      "scheme": "National Health Insurance Program (NHIP) — PhilHealth",
+      "financing_model_vi": "Bảo hiểm y tế xã hội bắt buộc toàn dân, một cơ quan chi trả; ngân sách trợ cấp phí cho người đóng gián tiếp",
+      "payer": "Philippine Health Insurance Corporation (PhilHealth)",
+      "funding_source_vi": "Phí đóng của người đóng trực tiếp; ngân sách (GAA) cho người đóng gián tiếp; sin tax, PAGCOR, PCSO",
+      "eligible_population_vi": "Mọi công dân Philippines (tự động) [PH-01, Sec. 5]",
+      "benefits_vi": "Dịch vụ cá nhân dự phòng, chữa bệnh, phục hồi, giảm nhẹ; gói quyền lợi thiết yếu gồm chăm sóc ban đầu, thuốc, chẩn đoán… (định nghĩa Sec. 4(i)); không nêu mức hưởng",
+      "outpatient_access_vi": "Luật yêu cầu quyền lợi ngoại trú toàn diện [PH-01, Sec. 6(b)]; gói chăm sóc ban đầu YAKAP qua phòng khám được gắn (PC 2026-0025 từ 2027)",
+      "payment_method_vi": "Luật định hướng trả trước, trọn gói theo nhóm bệnh (DRG) [PH-01, Sec. 18(b)]; YAKAP trả định suất gắn kết quả",
+      "provider_contracting_vi": "Cơ sở công/tư phải được PhilHealth công nhận (accreditation, RA 10606) và ký hợp đồng theo mạng lưới; phòng khám YAKAP cần cơ sở vật chất cố định [PH-08, V.A.3]",
+      "legal_basis_source_ids": [
+        "PH-01",
+        "PH-03",
+        "PH-04",
+        "PH-05"
+      ],
+      "claim_source_ids": [
+        "PH-01",
+        "PH-08"
+      ],
+      "verification_grade": "B"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1959-06-20",
+      "event_vi": "Phê chuẩn Medical Act RA 2382",
+      "event_type": "ban hành",
+      "source_id": "PH-06",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "1965-06-19",
+      "event_vi": "Phê chuẩn và có hiệu lực Hospital Licensure Act RA 4226",
+      "event_type": "có hiệu lực",
+      "source_id": "PH-07",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2004-02-10",
+      "event_vi": "Phê chuẩn RA 9241 sửa đổi RA 7875",
+      "event_type": "sửa đổi",
+      "source_id": "PH-05",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2013-06-19",
+      "event_vi": "Phê chuẩn RA 10606 (National Health Insurance Act of 2013)",
+      "event_type": "sửa đổi",
+      "source_id": "PH-04",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2019-02-20",
+      "event_vi": "Phê chuẩn Luật UHC RA 11223",
+      "event_type": "ban hành",
+      "source_id": "PH-01",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2026-12-05",
+      "event_vi": "Đăng báo PhilHealth Circular 2026-0025 (YAKAP)",
+      "event_type": "công bố",
+      "source_id": "PH-08",
+      "in_force_at_lock": false
+    },
+    {
+      "date": "2027-01-01",
+      "event_vi": "PC 2026-0025 (YAKAP) dự kiến có hiệu lực",
+      "event_type": "có hiệu lực",
+      "source_id": "PH-08",
+      "in_force_at_lock": false
+    }
+  ],
+  "recent_changes": [
+    {
+      "date": null,
+      "change_vi": "PhilHealth ban hành Tập I Omnibus IRR 2026 (PBR No. 3100, s. 2026) về thẩm quyền bán tư pháp; ngày đăng báo/hiệu lực chưa xác minh; các tập khác chưa thấy.",
+      "status": "chưa xác minh",
+      "source_ids": [
+        "PH-02"
+      ],
+      "verification_grade": "B"
+    },
+    {
+      "date": "2026-12-05",
+      "change_vi": "PC 2026-0025: gói chăm sóc ban đầu YAKAP mới (định suất 1.700 PHP gắn kết quả, đồng chi trả tư ≤900 PHP), bãi bỏ PC 2024-0013, hiệu lực 01/01/2027.",
+      "status": "chưa hiệu lực",
+      "source_ids": [
+        "PH-08"
+      ],
+      "verification_grade": "B"
+    }
+  ],
+  "review_log": {
+    "changes_vs_seed_vi": [
+      "Seed PH-01 xác nhận (Senate LRB, đọc qua Exa do WebFetch bị 403); toàn văn đọc trên Lawphil.",
+      "Seed PH-02 xác nhận: PDF chỉ là Tập I (Quasi-Judicial), Annex A của PBR No. 3100, s. 2026; không có ngày đăng/hiệu lực trong tài liệu.",
+      "Bổ sung PH-03 (RA 7875), PH-04 (RA 10606), PH-05 (RA 9241), PH-06 (RA 2382), PH-07 (RA 4226), PH-08 (PC 2026-0025 YAKAP).",
+      "PH-03: ngày phê chuẩn RA 7875 để null do bản Lawphil mâu thuẫn (Approved 21/01/1995 vs. thông qua 07/02/1995)."
+    ],
+    "inaccessible_urls": [
+      {
+        "url": "https://issuances-library.senate.gov.ph/legislative%2Bissuances/Republic%20Act%20No.%2011223",
+        "error": "HTTP 403 với WebFetch; đọc được qua Exa web_fetch"
+      }
+    ],
+    "unverified_vi": [
+      "Ngày phê chuẩn chính xác của RA 7875 (Lawphil mâu thuẫn nội tại).",
+      "Ngày đăng Công báo/hiệu lực của RA 11223 (Sec. 46: 15 ngày sau đăng).",
+      "Ngày đăng báo, nộp ONAR và hiệu lực của Omnibus IRR 2026 Tập I; sự tồn tại của các tập II–IV.",
+      "Có luật sửa đổi RA 11223 (đặc biệt Sec. 10 về phí) được ban hành 2020–2026 hay không — chỉ thấy dự luật.",
+      "Các sửa đổi của RA 2382 và cơ quan cấp phép hành nghề/bệnh viện hiện hành.",
+      "Quy định DOH về cấp phép cơ sở chăm sóc ban đầu (RA 11223 Sec. 6(d)).",
+      "PC 2024-0013 và PC 2025-0017 (quy định chăm sóc ban đầu đang áp dụng tại mốc) chưa đọc."
+    ],
+    "next_sources_vi": [
+      "Official Gazette (officialgazette.gov.ph) cho ngày đăng RA 11223 và các luật sửa đổi.",
+      "ONAR – UP Law Center cho ngày nộp Omnibus IRR Tập I và PC 2026-0025.",
+      "PhilHealth circulars 2024/2025 (PC 2024-0013, PC 2025-0017) và UHC IRR 2019 (UHC-IRR_Signed.pdf).",
+      "DOH Administrative Orders về cấp phép cơ sở chăm sóc ban đầu; PRC Board of Medicine."
+    ]
+  }
+}

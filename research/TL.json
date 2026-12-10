@@ -1,0 +1,829 @@
+{
+  "country_code": "TL",
+  "country_name_vi": "Timor-Leste (Đông Timor)",
+  "country_name_en": "Timor-Leste",
+  "accessed_at": "2026-12-09",
+  "sources": [
+    {
+      "source_id": "TL-01",
+      "pillar": "nen_tang",
+      "official_title": "Lei n.º 10/2004, de 24 de novembro – Lei do Sistema de Saúde (English: Law No. 10/2004 on the Health System)",
+      "original_language": "pt",
+      "title_vi": "Luật số 10/2004 về Hệ thống y tế",
+      "instrument_type": "Luật",
+      "instrument_number": "Lei n.º 10/2004",
+      "issuing_authority": "Parlamento Nacional",
+      "issued_date": "2004-11-24",
+      "publication_date": "2004-11-24",
+      "effective_date": null,
+      "legal_status": "đang hiệu lực",
+      "version_date": "2004-11-24",
+      "amendments": [
+        "Lei n.º 24/2021, de 19 de novembro (sửa lần 1)",
+        "Lei n.º 13/2022, de 21 de dezembro (sửa lần 2, tái công bố toàn văn)"
+      ],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Article 20, 24 (bản 2004)",
+      "original_excerpt": "The National Health Service is funded by the State Budget. (Article 20.1)",
+      "summary_vi": "Luật khung về hệ thống y tế: nguyên tắc, Dịch vụ Y tế Quốc gia (SNS), quyền – nghĩa vụ người sử dụng, tài chính, khu vực tư nhân. Bản tiếng Anh là văn bản gốc 2004 trước khi sửa đổi.",
+      "source_type": "P1",
+      "official_url": "https://mj.gov.tl/jornal/lawsTL/RDTL-Law/RDTL-Laws/Law-2004-10.pdf",
+      "supporting_url": "https://www.mj.gov.tl/jornal/public/docs/2022/serie_1/SERIE_I_NO_51_A.pdf",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "A",
+      "grade_reason_vi": "Đã đọc bản tiếng Anh 2004 và văn bản tái công bố tiếng Bồ Đào Nha (2022); danh mục luật của Quốc hội trên Jornal da República (2023–2026) không có lần sửa thứ ba.",
+      "translation_note_vi": "Bản tiếng Anh là bản dịch không chính thức của văn bản gốc 2004 và đã lỗi thời sau các lần sửa 2021–2022; dùng bản tiếng Bồ Đào Nha tái công bố (TL-03) làm căn cứ hiện hành.",
+      "unresolved_issues": "Ngày có hiệu lực của bản 2004 ('ngày sau ngày công bố') – ngày công bố chính xác chưa xác minh từ Jornal da República; danh mục Quốc hội ghi 11/11/2004 cho Lei 10/2004 (trùng ngày ban bố), trong khi tiêu đề ghi 24/11/2004."
+    },
+    {
+      "source_id": "TL-02",
+      "pillar": "nen_tang",
+      "official_title": "Lei n.º 24/2021, de 19 de novembro – Procede à primeira alteração à Lei n.º 10/2004, de 24 de novembro, Lei do Sistema de Saúde, e aprova medidas excecionais e temporárias de vigilância sanitária de resposta à pandemia da doença COVID-19",
+      "original_language": "pt",
+      "title_vi": "Luật số 24/2021 sửa đổi lần 1 Luật Hệ thống y tế và các biện pháp giám sát vệ sinh tạm thời ứng phó COVID-19",
+      "instrument_type": "Luật",
+      "instrument_number": "Lei n.º 24/2021",
+      "issuing_authority": "Parlamento Nacional",
+      "issued_date": "2021-11-18",
+      "publication_date": "2021-11-19",
+      "effective_date": "2021-11-20",
+      "legal_status": "hiệu lực một phần",
+      "version_date": "2021-11-19",
+      "amendments": [
+        "Artigo 3.º (biện pháp tạm thời) được gia hạn bởi Lei n.º 3/2022, Lei n.º 10/2022 và Lei n.º 11/2022 (mỗi lần 120 ngày)"
+      ],
+      "repeals_or_replacements": [
+        "Bãi bỏ n.º 2 do artigo 11.º da Lei n.º 10/2004"
+      ],
+      "relevant_court_decisions": [],
+      "article_reference": "Artigo 2.º, 3.º, 5.º, 6.º",
+      "original_excerpt": "A presente lei procede à primeira alteração à Lei n.º 10/2004, de 24 de novembro, Lei do Sistema de Saúde, e aprova medidas excecionais e temporárias de vigilância sanitária de resposta à pandemia da doença COVID-19. (Artigo 1.º)",
+      "summary_vi": "Sửa Artigo 10 (giám sát dịch tễ) và 11 (giám sát vệ sinh) của Luật 10/2004; cho phép Hội đồng Bộ trưởng áp dụng biện pháp tạm thời chống COVID-19 trong 120 ngày, có thể gia hạn.",
+      "source_type": "P1",
+      "official_url": "https://mj.gov.tl/jornal/public/docs/2021/serie_1/SERIE_I_NO_46_A.pdf",
+      "supporting_url": "https://mj.gov.tl/jornal/public/docs/2022/serie_1/SERIE_I_NO_45_B.pdf",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc văn bản trên Jornal da República (Série I, N.º 46 A) và luật gia hạn lần 3 (Lei 11/2022); chưa xác minh tình trạng các biện pháp tạm thời sau lần gia hạn cuối.",
+      "translation_note_vi": "Diễn giải tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": "Phần sửa Artigo 10–11 đã nhập vào bản tái công bố 2022 (TL-03). Artigo 3.º (biện pháp COVID tạm thời) – lần gia hạn cuối tìm thấy là Lei 11/2022 (120 ngày); chưa tìm thấy gia hạn tiếp, nên trạng thái hiện tại của Artigo 3.º 'chưa xác minh'."
+    },
+    {
+      "source_id": "TL-03",
+      "pillar": "nen_tang",
+      "official_title": "Lei n.º 13/2022, de 21 de dezembro – Segunda alteração à Lei n.º 10/2004, de 24 de novembro, Lei do Sistema de Saúde (com republicação)",
+      "original_language": "pt",
+      "title_vi": "Luật số 13/2022 sửa đổi lần 2 Luật Hệ thống y tế (kèm tái công bố toàn văn hiện hành)",
+      "instrument_type": "Luật",
+      "instrument_number": "Lei n.º 13/2022 (Jornal da República, Série I, N.º 51 A)",
+      "issuing_authority": "Parlamento Nacional",
+      "issued_date": "2022-12-20",
+      "publication_date": "2022-12-21",
+      "effective_date": "2022-12-22",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2022-12-21",
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Republicação: Artigo 1.º-A, 2.º, 5.º, 6.º, 7.º, 8.º, 14.º, 15.º, 17.º, 20.º, 21.º, 22.º, 24.º, 24.º-A, 24.º-B, 25.º",
+      "original_excerpt": "O financiamento do Serviço Nacional de Saúde é assegurado por verbas do Orçamento Geral do Estado. (Artigo 20.º, n.º 1)",
+      "summary_vi": "Sửa 22 điều, bổ sung 10 điều (1.º-A, 3.º-A, 4.º-A, 9.º-A, 13.º-A, 13.º-B, 17.º-A, 17.º-B, 24.º-A, 24.º-B) và tái công bố toàn văn Luật 10/2004: chăm sóc ban đầu là nền tảng, dịch vụ y tế cấp thành phố, khu vực tư bổ sung, bảo hiểm y tế tự nguyện bổ sung.",
+      "source_type": "P1",
+      "official_url": "https://www.mj.gov.tl/jornal/public/docs/2022/serie_1/SERIE_I_NO_51_A.pdf",
+      "supporting_url": "https://www.mj.gov.tl/jornal/?q=node%2F12",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "A",
+      "grade_reason_vi": "Đã đọc toàn văn Lei 13/2022 và bản tái công bố trên Jornal da República; danh mục luật Quốc hội 2023–2026 không có lần sửa tiếp; DL 20/2026 (07/2026) dẫn chiếu Luật 10/2004 'sửa bởi Lei 24/2021 và Lei 13/2022'.",
+      "translation_note_vi": "Bản tiếng Bồ Đào Nha là bản có giá trị pháp lý; diễn giải tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": null
+    },
+    {
+      "source_id": "TL-04",
+      "pillar": "kcb",
+      "official_title": "Decreto-Lei n.º 18/2004, de 1 de dezembro – Unidades Privadas de Saúde (Decree-Law No. 18/2004 on Private Health Units), alterado pelo Decreto-Lei n.º 23/2020, de 10 de junho",
+      "original_language": "pt",
+      "title_vi": "Nghị định-luật số 18/2004 về Cơ sở y tế tư nhân (sửa bởi Nghị định-luật 23/2020)",
+      "instrument_type": "Nghị định/Quy định Chính phủ",
+      "instrument_number": "Decreto-Lei n.º 18/2004; Decreto-Lei n.º 23/2020",
+      "issuing_authority": "Governo (Conselho de Ministros)",
+      "issued_date": "2004-11-23",
+      "publication_date": "2004-12-01",
+      "effective_date": null,
+      "legal_status": "đang hiệu lực",
+      "version_date": "2020-06-10",
+      "amendments": [
+        "Decreto-Lei n.º 23/2020, de 10 de junho (sửa Artigo 2, 4–9, 19, 22, 42, 43, 62)"
+      ],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Artigo 4.º, 5.º, 7.º (theo DL 23/2020); Article 7(1) (bản 2004)",
+      "original_excerpt": "O funcionamento das unidades privadas de saúde depende da obtenção de licença concedida pelos órgãos competentes do Ministério da Saúde (Artigo 4.º, n.º 1, redação do DL 23/2020)",
+      "summary_vi": "Điều kiện cấp phép, hoạt động và thanh tra cơ sở y tế tư nhân (bệnh viện, phòng khám đa khoa, phòng khám…): hồ sơ nộp Văn phòng Cấp phép và Đăng ký hoạt động y tế; giấy phép 3 năm, gia hạn; thanh tra bởi Văn phòng Thanh tra và Kiểm toán y tế.",
+      "source_type": "P1",
+      "official_url": "https://www.mj.gov.tl/jornal/public/docs/2020/serie_1/SERIE_I_NO_24.pdf",
+      "supporting_url": "https://www.mj.gov.tl/jornal/lawsTL/RDTL-Law/RDTL-Decree-Laws/Decree-Law-2004-18.pdf",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc phần sửa đổi DL 23/2020 trên Jornal da República và trích bản tiếng Anh 2004; danh mục Nghị định-luật đến 2026 chỉ có 1 lần sửa; chưa có bản hợp nhất chính thức.",
+      "translation_note_vi": "Bản tiếng Anh 2004 là bản dịch không chính thức của văn bản gốc trước sửa đổi.",
+      "unresolved_issues": "Thời hạn giấy phép 3 năm (Article 7.1 bản 2004) – DL 23/2020 ghi '7.º 1. (...)' tức giữ nguyên, nhưng chỉ xác nhận qua bản dịch tiếng Anh. Diploma ministerial về yêu cầu kỹ thuật (Artigo 62.º) chưa tìm thấy."
+    },
+    {
+      "source_id": "TL-05",
+      "pillar": "kcb",
+      "official_title": "Decreto-Lei n.º 88/2022, de 14 de dezembro – Terceira alteração ao Decreto-Lei n.º 14/2004, de 1 de setembro, sobre o Exercício das Profissões de Saúde",
+      "original_language": "pt",
+      "title_vi": "Nghị định-luật số 88/2022 sửa lần 3 Nghị định-luật 14/2004 về hành nghề y tế",
+      "instrument_type": "Nghị định/Quy định Chính phủ",
+      "instrument_number": "Decreto-Lei n.º 14/2004 (alterado pelos DL 40/2011, 4/2019, 88/2022)",
+      "issuing_authority": "Governo (Conselho de Ministros)",
+      "issued_date": "2022-11-29",
+      "publication_date": "2022-12-14",
+      "effective_date": "2023-01-01",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2022-12-14",
+      "amendments": [
+        "Decreto-Lei n.º 40/2011, de 21 de setembro (tái công bố)",
+        "Decreto-Lei n.º 4/2019, de 13 de março",
+        "Decreto-Lei n.º 88/2022, de 14 de dezembro"
+      ],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Artigo 4.º, 8.º, 9.º (redação DL 88/2022)",
+      "original_excerpt": "É condição para o exercício autónomo de profissões de saúde o registo prévio do profissional de saúde no Ministério da Saúde e ser titular de carteira profissional (Artigo 4.º, n.º 1)",
+      "summary_vi": "Hành nghề y tế phải đăng ký trước tại Bộ Y tế và có thẻ hành nghề; đăng ký hai giai đoạn (tạm thời để thực tập – đăng ký hành nghề độc lập sau khi đạt kỳ thi); hiệu lực đăng ký 5 năm (văn bằng do cơ quan quốc gia cấp) hoặc 1 năm (trường hợp khác).",
+      "source_type": "P1",
+      "official_url": "https://www.mj.gov.tl/jornal/public/docs/2022/serie_1/SERIE_I_NO_50.pdf",
+      "supporting_url": "https://www.mj.gov.tl/jornal/?q=node%2F1450",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc DL 88/2022 trên Jornal da República và văn bản gốc DL 14/2004; danh mục Nghị định-luật đến 2026 không có lần sửa thứ tư; chưa có bản hợp nhất chính thức.",
+      "translation_note_vi": "Diễn giải tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": "Văn bản sửa thường dẫn chiếu Luật 10/2004 kèm ngày khác nhau ('24 de setembro', '11 de novembro') – lỗi trích dẫn trong nguyên bản, không ảnh hưởng hiệu lực."
+    },
+    {
+      "source_id": "TL-06",
+      "pillar": "bhyt",
+      "official_title": "Lei n.º 12/2016, de 14 de novembro – Lei de Criação do Regime Contributivo de Segurança Social",
+      "original_language": "pt",
+      "title_vi": "Luật số 12/2016 thành lập chế độ an sinh xã hội có đóng góp",
+      "instrument_type": "Luật",
+      "instrument_number": "Lei n.º 12/2016 (Jornal da República, Série I, N.º 43 A)",
+      "issuing_authority": "Parlamento Nacional",
+      "issued_date": null,
+      "publication_date": "2016-11-14",
+      "effective_date": null,
+      "legal_status": "đang hiệu lực",
+      "version_date": "2016-11-14",
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Artigo 20.º",
+      "original_excerpt": "A proteção social conferida pelo regime geral integra as eventualidades de acidente de trabalho, maternidade, paternidade e adoção, invalidez, velhice e morte (Artigo 20.º, n.º 1)",
+      "summary_vi": "Chế độ an sinh xã hội chung có đóng góp của người lao động và người sử dụng lao động; danh mục rủi ro ban đầu không gồm chăm sóc y tế, có thể mở rộng dần (Artigo 20.º, n.º 2).",
+      "source_type": "P1",
+      "official_url": "http://www.mj.gov.tl/jornal/public/docs/2016/serie_1/SERIE_I_NO_43_A_pdf",
+      "supporting_url": "https://www.mj.gov.tl/jornal/?q=node%2F12",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc văn bản gốc trên Jornal da República; chưa kiểm tra đầy đủ các luật sửa đổi Lei 12/2016 (nếu có).",
+      "translation_note_vi": "Diễn giải tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": "Danh mục rủi ro đã được mở rộng bằng DL 37/2025 (trợ cấp ốm đau – TL-07); chưa xác minh luật sửa đổi Lei 12/2016."
+    },
+    {
+      "source_id": "TL-07",
+      "pillar": "bhyt",
+      "official_title": "Decreto-Lei n.º 37/2025, de 20 de outubro – Regime jurídico de proteção social na eventualidade de doença no âmbito do regime contributivo de segurança social",
+      "original_language": "pt",
+      "title_vi": "Nghị định-luật số 37/2025 về bảo vệ xã hội khi ốm đau trong chế độ an sinh xã hội có đóng góp",
+      "instrument_type": "Nghị định/Quy định Chính phủ",
+      "instrument_number": "Decreto-Lei n.º 37/2025 (Série I, N.º 42 D)",
+      "issuing_authority": "Governo (Conselho de Ministros)",
+      "issued_date": "2025-10-16",
+      "publication_date": "2025-10-20",
+      "effective_date": "2025-10-21",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2025-10-20",
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Artigo 1.º, 3.º, 4.º",
+      "original_excerpt": "A proteção na eventualidade de doença realiza-se mediante a atribuição de prestação destinada a compensar a perda presumida de remuneração, em consequência de incapacidade temporária para o trabalho. (Artigo 1.º, n.º 2)",
+      "summary_vi": "Trợ cấp ốm đau (subsídio de doença) bằng tiền bù thu nhập khi mất khả năng lao động tạm thời cho người tham gia chế độ chung – KHÔNG chi trả chi phí khám chữa bệnh.",
+      "source_type": "P1",
+      "official_url": "https://www.mj.gov.tl/jornal/public/docs/2025/serie_1/SERIE_I_NO_42_D.pdf",
+      "supporting_url": "https://www.mj.gov.tl/jornal/?q=node%2F13",
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc văn bản trên Jornal da República (đối tượng, phạm vi, hiệu lực); danh mục Nghị định-luật đến 2026 không có sửa đổi; mức trợ cấp không trích.",
+      "translation_note_vi": "Diễn giải tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": "Không được đánh đồng với bảo hiểm y tế: đây là trợ cấp thay thế thu nhập, không phải quỹ chi trả dịch vụ y tế."
+    },
+    {
+      "source_id": "TL-08",
+      "pillar": "bhyt",
+      "official_title": "Decreto-Lei n.º 20/2026, de 15 de julho – Aprova o valor das taxas a cobrar pela realização de exames laboratoriais pelos laboratórios das instituições do Serviço Nacional de Saúde",
+      "original_language": "pt",
+      "title_vi": "Nghị định-luật số 20/2026 về mức phí xét nghiệm tại phòng xét nghiệm của các cơ sở thuộc SNS",
+      "instrument_type": "Nghị định/Quy định Chính phủ",
+      "instrument_number": "Decreto-Lei n.º 20/2026 (Série I, N.º 28)",
+      "issuing_authority": "Governo (Conselho de Ministros)",
+      "issued_date": "2026-07-13",
+      "publication_date": "2026-07-15",
+      "effective_date": "2026-07-01",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2026-07-15",
+      "amendments": [],
+      "repeals_or_replacements": [
+        "Bãi bỏ phần phân tích xét nghiệm trong Diploma Ministerial 006/2003 và 2/2006; Diploma Ministerial Conjunto 34/MF-MS/IX/2020 (giá xét nghiệm SARS-CoV-2)"
+      ],
+      "relevant_court_decisions": [],
+      "article_reference": "Artigo 2.º, 3.º, 6.º, 9.º",
+      "original_excerpt": "Os montantes das taxas cobradas constituem receita da instituição do Serviço Nacional de Saúde que realizou o exame laboratorial. (Artigo 6.º)",
+      "summary_vi": "Ban hành theo Artigo 21.º, n.º 4 Luật 10/2004: biểu phí xét nghiệm tại SNS áp dụng cho công dân và người nước ngoài; miễn cho người đang được SNS chăm sóc và một số nhóm (đào tạo/học bổng nhà nước); phí là nguồn thu của cơ sở.",
+      "source_type": "P1",
+      "official_url": "https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_28.pdf",
+      "supporting_url": null,
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đã đọc văn bản trên Jornal da República; văn bản mới, không có sửa đổi trong danh mục; chưa trích biểu phí chi tiết.",
+      "translation_note_vi": "Diễn giải tiếng Việt là bản dịch tham khảo.",
+      "unresolved_issues": "Hiệu lực ghi 01/07/2026 trong khi công bố 15/07/2026 (hiệu lực hồi tố theo văn bản). Tiêu đề Artigo 3.º (miễn phí) đọc qua trích đoạn – nội dung miễn trừ được xác nhận, tiêu đề chưa."
+    },
+    {
+      "source_id": "TL-09",
+      "pillar": "kcb",
+      "official_title": "Diploma Ministerial n.º 4/2026, de 25 de fevereiro – Aprova o montante e o procedimento de cobrança das taxas para o licenciamento das unidades privadas de saúde",
+      "original_language": "pt",
+      "title_vi": "Quyết định Bộ trưởng Y tế số 4/2026 về mức và thủ tục thu phí cấp phép cơ sở y tế tư nhân",
+      "instrument_type": "Thông tư/Quy định bộ",
+      "instrument_number": "Diploma Ministerial n.º 4/2026 (Série I, N.º 8)",
+      "issuing_authority": "Ministra da Saúde",
+      "issued_date": "2026-01-08",
+      "publication_date": "2026-02-25",
+      "effective_date": "2026-02-26",
+      "legal_status": "đang hiệu lực",
+      "version_date": "2026-02-25",
+      "amendments": [],
+      "repeals_or_replacements": [],
+      "relevant_court_decisions": [],
+      "article_reference": "Artigo 1.º, 2.º",
+      "original_excerpt": "O presente diploma aprova o montante e a cobrança das taxas pelo licenciamento das unidades privadas de saúde previstas no n.º 7 do artigo 7.º do Decreto-Lei n.º 18/2004 (Artigo 1.º)",
+      "summary_vi": "Thi hành Artigo 7.º, n.º 7 DL 18/2004 (sửa 2020): ấn định phí cấp phép, kiểm tra và đăng ký cơ sở y tế tư nhân theo nguyên tắc tương xứng.",
+      "source_type": "P1",
+      "official_url": "https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_8.pdf",
+      "supporting_url": null,
+      "accessed_at": "2026-12-09",
+      "verification_grade": "B",
+      "grade_reason_vi": "Đọc các điều đầu và điều khoản hiệu lực trên văn bản Jornal da República (qua trích đoạn); chưa đọc toàn bộ biểu phí.",
+      "translation_note_vi": null,
+      "unresolved_issues": "Ngày hiệu lực suy ra từ 'ngày sau ngày công bố' (công bố 25/02/2026)."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "TL-C01",
+      "pillar": "nen_tang",
+      "text_vi": "Quyền cơ bản về y tế được bảo đảm bởi Dịch vụ Y tế Quốc gia (SNS); khu vực tư và xã hội chỉ tham gia bổ sung, tạm thời, theo thỏa thuận khi có nhu cầu chính đáng.",
+      "citation": "[TL-03, Artigo 2.º, n.º 1]",
+      "source_ids": [
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "TL-C02",
+      "pillar": "nen_tang",
+      "text_vi": "SNS mang tính phổ cập, toàn diện, công bằng, 'có xu hướng miễn phí' (có thể thu đóng góp hợp lý) và được tài trợ bởi Ngân sách Nhà nước (OGE).",
+      "citation": "[TL-03, Artigo 14.º]",
+      "source_ids": [
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "TL-C03",
+      "pillar": "nen_tang",
+      "text_vi": "Người thụ hưởng SNS: mọi công dân Timor-Leste, người nước ngoài cư trú (theo nguyên tắc có đi có lại) và người không quốc tịch cư trú.",
+      "citation": "[TL-03, Artigo 15.º, n.º 1]",
+      "source_ids": [
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "TL-C04",
+      "pillar": "nen_tang",
+      "text_vi": "Luật 10/2004 đã được sửa hai lần: Lei 24/2021 (giám sát dịch tễ, vệ sinh; biện pháp COVID-19) và Lei 13/2022 (sửa 22 điều, thêm 10 điều, tái công bố toàn văn).",
+      "citation": "[TL-02, Artigo 1.º–2.º]; [TL-03, Artigo 1.º–4.º]",
+      "source_ids": [
+        "TL-02",
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": "Chưa thấy lần sửa thứ ba trong danh mục luật Quốc hội 2023–2026."
+    },
+    {
+      "claim_id": "TL-C05",
+      "pillar": "kcb",
+      "text_vi": "Chăm sóc ban đầu là nền tảng tổ chức dịch vụ y tế công; các tuyến (ban đầu, thứ cấp, tam cấp, giảm nhẹ, tại nhà) phải liên kết chặt, dành tuyến chuyên sâu cho ca cần thiết.",
+      "citation": "[TL-03, Artigo 6.º, n.º 1–3]",
+      "source_ids": [
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "TL-C06",
+      "pillar": "kcb",
+      "text_vi": "Dịch vụ y tế cấp thành phố (serviços municipais de saúde) chịu trách nhiệm bảo đảm chăm sóc ban đầu cho dân cư địa bàn, theo luật về chính quyền địa phương.",
+      "citation": "[TL-03, Artigo 17.º]",
+      "source_ids": [
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "TL-C07",
+      "pillar": "kcb",
+      "text_vi": "Người sử dụng có quyền chọn cơ sở (trong giới hạn nguồn lực), đồng ý hoặc từ chối điều trị, được bảo mật dữ liệu, được thông tin và khiếu nại.",
+      "citation": "[TL-03, Artigo 7.º, n.º 1]",
+      "source_ids": [
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "TL-C08",
+      "pillar": "kcb",
+      "text_vi": "Mọi cơ sở y tế tư nhân (vì lợi nhuận hoặc không) chịu cấp phép, quản lý và giám sát chất lượng của thành viên Chính phủ phụ trách y tế.",
+      "citation": "[TL-03, Artigo 24.º, n.º 1]",
+      "source_ids": [
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "TL-C09",
+      "pillar": "kcb",
+      "text_vi": "Cơ sở y tế tư nhân chỉ hoạt động khi có giấy phép của Bộ Y tế; hồ sơ nộp Văn phòng Cấp phép và Đăng ký hoạt động y tế; phí cấp phép quy định tại Diploma Ministerial 4/2026.",
+      "citation": "[TL-04, Artigo 4.º–5.º]; [TL-09, Artigo 1.º]",
+      "source_ids": [
+        "TL-04",
+        "TL-09"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Chưa có bản hợp nhất chính thức của DL 18/2004."
+    },
+    {
+      "claim_id": "TL-C10",
+      "pillar": "kcb",
+      "text_vi": "Hành nghề y tế độc lập cần đăng ký trước tại Bộ Y tế và có thẻ hành nghề; đăng ký có hiệu lực 5 năm (văn bằng do cơ quan quốc gia cấp) hoặc 1 năm (trường hợp khác).",
+      "citation": "[TL-05, Artigo 4.º, n.º 1; Artigo 9.º, n.º 1]",
+      "source_ids": [
+        "TL-05"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Hiệu lực từ 01/01/2023; chưa có bản hợp nhất chính thức."
+    },
+    {
+      "claim_id": "TL-C11",
+      "pillar": "kcb",
+      "text_vi": "Hành nghề y tế tư theo chế độ tự do chịu sự giám sát của thành viên Chính phủ phụ trách y tế, không ảnh hưởng chức năng của các hội nghề nghiệp.",
+      "citation": "[TL-03, Artigo 24.º-B]",
+      "source_ids": [
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "TL-C12",
+      "pillar": "bhyt",
+      "text_vi": "Tài chính SNS do Ngân sách Nhà nước bảo đảm; SNS được thu nguồn riêng: phí phòng riêng, bên thứ ba chịu trách nhiệm (phân hệ y tế, công ty bảo hiểm), người không thụ hưởng, đóng góp hợp lý và phí điều tiết.",
+      "citation": "[TL-03, Artigo 20.º]",
+      "source_ids": [
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": "Đây là tài trợ ngân sách, không phải bảo hiểm y tế xã hội."
+    },
+    {
+      "claim_id": "TL-C13",
+      "pillar": "bhyt",
+      "text_vi": "Có thể thu 'đóng góp hợp lý' và 'phí điều tiết' (taxas moderadoras) theo nghị định-luật, miễn cho nhóm thiệt thòi; phí điều tiết không được cản trở tiếp cận chăm sóc.",
+      "citation": "[TL-03, Artigo 21.º, n.º 1–4]",
+      "source_ids": [
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": "Chưa tìm thấy nghị định-luật ấn định đóng góp hợp lý/taxas moderadoras chung; DL 20/2026 chỉ áp dụng cho xét nghiệm."
+    },
+    {
+      "claim_id": "TL-C14",
+      "pillar": "bhyt",
+      "text_vi": "Từ 01/07/2026, xét nghiệm tại phòng xét nghiệm SNS thu phí theo biểu phí; miễn cho người đang được SNS chăm sóc; phí là nguồn thu của cơ sở thực hiện.",
+      "citation": "[TL-08, Artigo 2.º, 3.º, 6.º, 9.º]",
+      "source_ids": [
+        "TL-08"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "TL-C15",
+      "pillar": "bhyt",
+      "text_vi": "Bảo hiểm y tế là tự nguyện và mang tính bổ sung so với SNS; bên bảo hiểm phải thông tin rõ điều kiện hợp đồng và giới hạn số tiền bảo hiểm.",
+      "citation": "[TL-03, Artigo 25.º]",
+      "source_ids": [
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "TL-C16",
+      "pillar": "bhyt",
+      "text_vi": "Chế độ an sinh xã hội có đóng góp (Lei 12/2016) không bao gồm chi trả dịch vụ y tế; DL 37/2025 chỉ bổ sung trợ cấp ốm đau bù thu nhập khi mất khả năng lao động tạm thời.",
+      "citation": "[TL-06, Artigo 20.º, n.º 1]; [TL-07, Artigo 1.º, n.º 2; Artigo 4.º]",
+      "source_ids": [
+        "TL-06",
+        "TL-07"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "B",
+      "uncertainty_note_vi": "Chưa tìm thấy luật thành lập quỹ bảo hiểm y tế xã hội trong phạm vi rà soát."
+    },
+    {
+      "claim_id": "TL-C17",
+      "pillar": "bhyt",
+      "text_vi": "SNS chỉ đồng chi trả điều trị ở nước ngoài trong trường hợp ngoại lệ: không thể bảo đảm chăm sóc thiết yếu trong nước, chi phí hợp lý và có kinh phí.",
+      "citation": "[TL-03, Artigo 22.º, n.º 2]",
+      "source_ids": [
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": null
+    },
+    {
+      "claim_id": "TL-C18",
+      "pillar": "bhyt",
+      "text_vi": "SNS có thể hoạt động qua cơ sở riêng hoặc ký thỏa thuận với đơn vị tư nhân khi có lợi về chất lượng và chi phí, miễn bảo đảm quyền tiếp cận của người thụ hưởng.",
+      "citation": "[TL-03, Artigo 5.º, n.º 4]",
+      "source_ids": [
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": "Chưa tìm thấy văn bản quy định cơ chế ký thỏa thuận/thanh toán cụ thể."
+    },
+    {
+      "claim_id": "TL-C19",
+      "pillar": "benh_man_tinh",
+      "text_vi": "Luật định nghĩa và đưa vào SNS chăm sóc liên tục tích hợp (tam cấp), chăm sóc giảm nhẹ, chăm sóc tại nhà và mô hình 'Saúde na família' với thăm khám tại hộ gia đình định kỳ.",
+      "citation": "[TL-03, Artigo 1.º-A alíneas b), e), f), j); Artigo 6.º, n.º 1–2]",
+      "source_ids": [
+        "TL-03"
+      ],
+      "legal_status": "đang hiệu lực",
+      "verification_grade": "A",
+      "uncertainty_note_vi": "Không tìm thấy quy định riêng về quản lý bệnh mạn tính hay khám từ xa trong phạm vi rà soát."
+    }
+  ],
+  "profile": {
+    "nen_tang": {
+      "headline_vi": "Luật Hệ thống y tế số 10/2004 (Lei do Sistema de Saúde), sửa 2021 và 2022",
+      "scope_vi": "Luật khung: quyền được bảo vệ sức khỏe, chính sách y tế, Dịch vụ Y tế Quốc gia (SNS) phổ cập và có xu hướng miễn phí, quyền – nghĩa vụ người sử dụng, khu vực tư bổ sung.",
+      "authority_vi": "Thành viên Chính phủ phụ trách y tế (Bộ Y tế); dịch vụ y tế cấp thành phố; Vùng hành chính đặc biệt Oe-Cusse Ambeno.",
+      "version_vi": "Bản hiện hành là văn bản tái công bố kèm Lei 13/2022 (Jornal da República, Série I, N.º 51 A, 21/12/2022; hiệu lực 22/12/2022). Không thấy sửa đổi sau đó đến 09/12/2026.",
+      "source_ids": [
+        "TL-01",
+        "TL-02",
+        "TL-03"
+      ],
+      "claim_ids": [
+        "TL-C01",
+        "TL-C02",
+        "TL-C03",
+        "TL-C04"
+      ]
+    },
+    "kcb": {
+      "headline_vi": "Luật 10/2004 (Artigo 6, 7, 24) + DL 18/2004 (cơ sở tư) + DL 14/2004 (hành nghề)",
+      "regulators_vi": "Bộ Y tế: Văn phòng Cấp phép và Đăng ký hoạt động y tế; Văn phòng Thanh tra và Kiểm toán y tế.",
+      "facility_licensing_vi": "Cơ sở tư phải có giấy phép của Bộ Y tế (DL 18/2004 sửa bởi DL 23/2020); phí cấp phép theo Diploma Ministerial 4/2026.",
+      "patient_rights_referral_vi": "Quyền người sử dụng tại Artigo 7.º; tổ chức theo tuyến, chăm sóc ban đầu là nền tảng (Artigo 6.º); chuyển ra nước ngoài là ngoại lệ (Artigo 22.º).",
+      "source_ids": [
+        "TL-03",
+        "TL-04",
+        "TL-05",
+        "TL-09"
+      ],
+      "claim_ids": [
+        "TL-C05",
+        "TL-C06",
+        "TL-C07",
+        "TL-C08",
+        "TL-C09",
+        "TL-C10",
+        "TL-C11"
+      ]
+    },
+    "bhyt": {
+      "headline_vi": "Tài trợ từ Ngân sách Nhà nước cho SNS (Luật 10/2004, Artigo 14, 20, 21)",
+      "model_vi": "Tài trợ ngân sách (SNS) + nguồn thu riêng (phí, đóng góp hợp lý, bên thứ ba) + bảo hiểm y tế tư tự nguyện bổ sung. Chưa tìm thấy bảo hiểm y tế xã hội trong phạm vi rà soát.",
+      "source_ids": [
+        "TL-03",
+        "TL-06",
+        "TL-07",
+        "TL-08"
+      ],
+      "claim_ids": [
+        "TL-C12",
+        "TL-C13",
+        "TL-C14",
+        "TL-C15",
+        "TL-C16",
+        "TL-C17",
+        "TL-C18"
+      ]
+    },
+    "benh_man_tinh": {
+      "status_vi": "Có căn cứ hạn chế: luật định nghĩa chăm sóc liên tục tích hợp, giảm nhẹ, tại nhà và mô hình Saúde na família; chưa tìm thấy quy định riêng về bệnh mạn tính hay khám từ xa trong phạm vi rà soát.",
+      "source_ids": [
+        "TL-03"
+      ],
+      "claim_ids": [
+        "TL-C19"
+      ]
+    },
+    "money_flow": {
+      "funding_sources_vi": [
+        "Ngân sách Nhà nước (Orçamento Geral do Estado)",
+        "Nguồn thu riêng của SNS: phí phòng riêng, đóng góp hợp lý, phí điều tiết, phí xét nghiệm, thanh toán của bên thứ ba (phân hệ y tế, công ty bảo hiểm), quà tặng"
+      ],
+      "pools_payers_vi": [],
+      "providers_vi": [
+        "SNS: bệnh viện công, dịch vụ y tế cấp thành phố (trung tâm y tế cộng đồng, trạm y tế)",
+        "Đơn vị tư nhân và tổ chức xã hội ký thỏa thuận với SNS (bổ sung, khi có lợi về chất lượng/chi phí)",
+        "Cơ sở tư nhân được cấp phép (nguồn thanh toán tại cơ sở tư: Chưa xác minh)"
+      ],
+      "patient_vi": "Người thụ hưởng SNS được chăm sóc có xu hướng miễn phí; có thể trả đóng góp hợp lý/phí điều tiết/phí xét nghiệm theo văn bản, có miễn trừ cho nhóm thiệt thòi; có thể mua bảo hiểm tư tự nguyện bổ sung.",
+      "basis_note_vi": "Mô hình tóm lược dựa trên [TL-03, Artigo 2, 5, 14, 20, 21, 25], [TL-08], [TL-06, Artigo 20], [TL-07]. Không có quỹ bảo hiểm y tế xã hội được luật thành lập trong phạm vi rà soát.",
+      "source_ids": [
+        "TL-03",
+        "TL-08",
+        "TL-06",
+        "TL-07"
+      ]
+    }
+  },
+  "matrix": {
+    "nen_tang": {
+      "label_vi": "Lei 10/2004 (sửa bởi Lei 24/2021, Lei 13/2022)",
+      "year": "2004",
+      "source_ids": [
+        "TL-01",
+        "TL-03"
+      ]
+    },
+    "kcb": {
+      "label_vi": "DL 18/2004 (cơ sở tư, sửa 2020); DL 14/2004 (hành nghề, sửa 2022)",
+      "year": "2004",
+      "source_ids": [
+        "TL-04",
+        "TL-05"
+      ]
+    },
+    "bhyt": {
+      "label_vi": "Lei 10/2004 Artigo 20–21 (ngân sách nhà nước, phí); không có BHYT xã hội",
+      "year": "2022",
+      "source_ids": [
+        "TL-03"
+      ]
+    }
+  },
+  "schemes": [
+    {
+      "scheme": "Serviço Nacional de Saúde (SNS) – tài trợ ngân sách",
+      "financing_model_vi": "Tài trợ từ Ngân sách Nhà nước (không phải bảo hiểm y tế xã hội); có nguồn thu riêng từ phí và bên thứ ba",
+      "payer": "Nhà nước qua Ngân sách Nhà nước (OGE); không có cơ quan bảo hiểm",
+      "funding_source_vi": "Ngân sách Nhà nước; phí điều tiết, đóng góp hợp lý, phí xét nghiệm, thanh toán của bên thứ ba và người không thụ hưởng",
+      "eligible_population_vi": "Công dân Timor-Leste; người nước ngoài cư trú (có đi có lại); người không quốc tịch cư trú",
+      "benefits_vi": "Chăm sóc ban đầu, thứ cấp, tam cấp, giảm nhẹ, tại nhà, vận chuyển người bệnh; luật có thể xác định/loại trừ dịch vụ; điều trị nước ngoài chỉ trong trường hợp ngoại lệ",
+      "outpatient_access_vi": "Qua dịch vụ y tế cấp thành phố (chăm sóc ban đầu) và các tuyến liên kết; người dùng được chọn cơ sở trong giới hạn nguồn lực",
+      "payment_method_vi": "Chưa xác minh (không tìm thấy văn bản về cơ chế thanh toán cho nhà cung cấp; cơ sở công hoạt động bằng ngân sách)",
+      "provider_contracting_vi": "SNS có thể ký thỏa thuận với đơn vị tư/xã hội khi có lợi về chất lượng và chi phí và bảo đảm quyền tiếp cận; khu vực tư tham gia bổ sung, tạm thời theo thỏa thuận (Artigo 2.º, 5.º)",
+      "legal_basis_source_ids": [
+        "TL-03"
+      ],
+      "claim_source_ids": [],
+      "verification_grade": "A",
+      "claim_ids": [
+        "TL-C01",
+        "TL-C02",
+        "TL-C03",
+        "TL-C12",
+        "TL-C13",
+        "TL-C17",
+        "TL-C18"
+      ]
+    },
+    {
+      "scheme": "Bảo hiểm y tế tư tự nguyện",
+      "financing_model_vi": "Bảo hiểm thương mại tự nguyện, bổ sung cho SNS",
+      "payer": "Công ty bảo hiểm",
+      "funding_source_vi": "Phí bảo hiểm do người mua trả (chi tiết: Chưa xác minh)",
+      "eligible_population_vi": "Người tự nguyện tham gia",
+      "benefits_vi": "Theo hợp đồng; bên bảo hiểm phải thông tin về giới hạn số tiền bảo hiểm",
+      "outpatient_access_vi": "Chưa xác minh",
+      "payment_method_vi": "Chưa xác minh",
+      "provider_contracting_vi": "Chưa xác minh",
+      "legal_basis_source_ids": [
+        "TL-03"
+      ],
+      "claim_source_ids": [],
+      "verification_grade": "B",
+      "claim_ids": [
+        "TL-C15"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2004-09-01",
+      "event_vi": "Nghị định-luật 14/2004 về hành nghề y tế (ngày theo tiêu đề)",
+      "event_type": "ban hành",
+      "source_id": "TL-05",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2004-11-24",
+      "event_vi": "Luật 10/2004 về Hệ thống y tế (ngày theo tiêu đề; Quốc hội thông qua 29/09/2004, ban bố 11/11/2004)",
+      "event_type": "ban hành",
+      "source_id": "TL-01",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2004-12-01",
+      "event_vi": "Nghị định-luật 18/2004 về cơ sở y tế tư nhân",
+      "event_type": "ban hành",
+      "source_id": "TL-04",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2016-11-14",
+      "event_vi": "Luật 12/2016 lập chế độ an sinh xã hội có đóng góp (không gồm chi trả y tế)",
+      "event_type": "công bố",
+      "source_id": "TL-06",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2020-06-10",
+      "event_vi": "DL 23/2020 sửa DL 18/2004 về cấp phép cơ sở y tế tư nhân",
+      "event_type": "sửa đổi",
+      "source_id": "TL-04",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2021-11-19",
+      "event_vi": "Lei 24/2021 sửa lần 1 Luật 10/2004 (giám sát dịch tễ/vệ sinh, COVID-19)",
+      "event_type": "sửa đổi",
+      "source_id": "TL-02",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2022-12-21",
+      "event_vi": "Lei 13/2022 sửa lần 2 và tái công bố Luật 10/2004",
+      "event_type": "sửa đổi",
+      "source_id": "TL-03",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2023-01-01",
+      "event_vi": "DL 88/2022 (sửa lần 3 DL 14/2004 về hành nghề y tế) có hiệu lực",
+      "event_type": "có hiệu lực",
+      "source_id": "TL-05",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2025-10-21",
+      "event_vi": "DL 37/2025 về trợ cấp ốm đau trong an sinh xã hội có đóng góp có hiệu lực",
+      "event_type": "có hiệu lực",
+      "source_id": "TL-07",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2026-02-25",
+      "event_vi": "Công bố Diploma Ministerial 4/2026 về phí cấp phép cơ sở y tế tư nhân",
+      "event_type": "công bố",
+      "source_id": "TL-09",
+      "in_force_at_lock": true
+    },
+    {
+      "date": "2026-07-01",
+      "event_vi": "DL 20/2026 về phí xét nghiệm tại SNS có hiệu lực (công bố 15/07/2026)",
+      "event_type": "có hiệu lực",
+      "source_id": "TL-08",
+      "in_force_at_lock": true
+    }
+  ],
+  "recent_changes": [
+    {
+      "date": "2022-12-22",
+      "change_vi": "Lei 13/2022: sửa 22 điều, thêm 10 điều, tái công bố Luật Hệ thống y tế (chăm sóc ban đầu là nền tảng, dịch vụ y tế cấp thành phố, bảo hiểm tư tự nguyện bổ sung, taxas moderadoras).",
+      "status": "đang hiệu lực",
+      "source_ids": [
+        "TL-03"
+      ],
+      "verification_grade": "A"
+    },
+    {
+      "date": "2023-01-01",
+      "change_vi": "DL 88/2022: đăng ký hành nghề hai giai đoạn, thẻ hành nghề, hiệu lực đăng ký 5 năm/1 năm, tăng mức phạt.",
+      "status": "đang hiệu lực",
+      "source_ids": [
+        "TL-05"
+      ],
+      "verification_grade": "B"
+    },
+    {
+      "date": "2025-10-21",
+      "change_vi": "DL 37/2025: trợ cấp ốm đau bằng tiền (bù thu nhập) trong an sinh xã hội có đóng góp – không phải bảo hiểm chi phí y tế.",
+      "status": "đang hiệu lực",
+      "source_ids": [
+        "TL-07"
+      ],
+      "verification_grade": "B"
+    },
+    {
+      "date": "2026-02-26",
+      "change_vi": "Diploma Ministerial 4/2026: phí cấp phép cơ sở y tế tư nhân.",
+      "status": "đang hiệu lực",
+      "source_ids": [
+        "TL-09"
+      ],
+      "verification_grade": "B"
+    },
+    {
+      "date": "2026-07-01",
+      "change_vi": "DL 20/2026: biểu phí xét nghiệm tại SNS (miễn cho người đang được SNS chăm sóc).",
+      "status": "đang hiệu lực",
+      "source_ids": [
+        "TL-08"
+      ],
+      "verification_grade": "B"
+    }
+  ],
+  "review_log": {
+    "changes_vs_seed_vi": [
+      "Seed TL-01 xác nhận: bản tiếng Anh là văn bản 2004 (trước sửa đổi); đã đối chiếu với bản tiếng Bồ Đào Nha tái công bố 2022.",
+      "Seed TL-02 tách: Lei 24/2021 đọc tại Série I, N.º 46 A (19/11/2021); danh mục luật Quốc hội (node/12) xác nhận chỉ có 2 lần sửa đến 2026.",
+      "Seed TL-03 xác nhận: Lei 13/2022 tại Série I, N.º 51 A (21/12/2022), kèm tái công bố toàn văn – dùng làm bản hiện hành.",
+      "Bổ sung TL-04 (DL 18/2004 + DL 23/2020), TL-05 (DL 14/2004 sửa đến DL 88/2022), TL-09 (Diploma Ministerial 4/2026) cho cấp phép cơ sở và người hành nghề.",
+      "Bổ sung TL-06 (Lei 12/2016) và TL-07 (DL 37/2025) để kiểm tra an sinh xã hội: không bao gồm chi trả dịch vụ y tế; TL-08 (DL 20/2026) về phí dịch vụ SNS."
+    ],
+    "inaccessible_urls": [
+      {
+        "url": "https://www.mj.gov.tl/jornal/public/docs/2016/serie_1/SERIE_I_NO_43_A.pdf",
+        "error": "HTTP 404; bản đúng là http://www.mj.gov.tl/jornal/public/docs/2016/serie_1/SERIE_I_NO_43_A_pdf (đã đọc)."
+      }
+    ],
+    "unverified_vi": [
+      "Chưa có bản hợp nhất chính thức của DL 18/2004 và DL 14/2004; một số chi tiết (thời hạn giấy phép 3 năm) chỉ xác nhận qua bản dịch tiếng Anh 2004.",
+      "Chưa tìm thấy nghị định-luật chung ấn định 'contribuições acessíveis' và 'taxas moderadoras' theo Artigo 21.º; chỉ thấy văn bản phí riêng (xét nghiệm, cấp phép).",
+      "Cơ chế thanh toán/thỏa thuận giữa SNS và cơ sở tư (Artigo 5.º, n.º 4) chưa tìm thấy văn bản thi hành.",
+      "Tình trạng hiện tại của biện pháp COVID-19 tạm thời (Artigo 3.º Lei 24/2021) sau lần gia hạn Lei 11/2022.",
+      "Các sửa đổi (nếu có) của Lei 12/2016 chưa kiểm tra đầy đủ."
+    ],
+    "next_sources_vi": [
+      "Jornal da República – Decretos-Leis và Diplomas Ministeriais (mj.gov.tl/jornal/?q=node/13) về taxas moderadoras, referenciação ao estrangeiro, quy chế SNS/bệnh viện (DL 11/2012 sửa 2016).",
+      "Diploma ministerial về yêu cầu kỹ thuật cấp phép cơ sở tư (Artigo 62.º DL 18/2004 sửa 2020).",
+      "Ngân sách Nhà nước 2026 (Lei 8/2025 sửa bởi Lei 8/2026) để xác nhận phân bổ cho Bộ Y tế."
+    ]
+  }
+}
