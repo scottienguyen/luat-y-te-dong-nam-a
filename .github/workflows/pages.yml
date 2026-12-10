@@ -1,8 +1,13 @@
 name: Deploy website
 
+# One GitHub Pages site serves both environments:
+#   main    -> https://<user>.github.io/<repo>/          (production)
+#   staging -> https://<user>.github.io/<repo>/staging/  (staging)
+# A push to either branch rebuilds both, so neither overwrites the other.
+
 on:
   push:
-    branches: [main]
+    branches: [main, staging]
   workflow_dispatch:
 
 permissions:
@@ -18,19 +23,55 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout main (production)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: prod
+
+      - name: Does a staging branch exist?
+        id: stg
+        run: |
+          if git ls-remote --exit-code --heads "https://github.com/${{ github.repository }}" staging >/dev/null; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout staging
+        if: steps.stg.outputs.exists == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: staging
+          path: stg
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Build data (research/*.json -> data.js + deliverables)
-        run: python research/build_data.py .
-      - name: Build standalone HTML
-        run: python research/make_standalone.py .
-      - name: Build site
-        run: python research/build_site.py .
+
+      - name: Build production
+        working-directory: prod
+        run: |
+          python research/build_data.py .
+          python research/make_standalone.py .
+          python research/build_site.py .
+
+      - name: Build staging
+        if: steps.stg.outputs.exists == 'true'
+        working-directory: stg
+        run: |
+          python research/build_data.py .
+          python research/make_standalone.py .
+          python research/build_site.py . --staging
+
+      - name: Combine
+        run: |
+          mkdir -p site
+          cp -r prod/_site/. site/
+          if [ -d stg/_site ]; then cp -r stg/_site site/staging; fi
+          ls -la site site/staging 2>/dev/null || true
+
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: site
 
   deploy:
     needs: build
