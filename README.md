@@ -2,8 +2,9 @@
 
 Báo cáo tương tác của Viện Gút. Mốc khóa dữ liệu: 09/12/2026.
 
-- Link chia sẻ (nhánh `main`): https://luatyte.viengut.vn/ — chạy khi đã có bản ghi DNS. Trước đó dùng https://scottienguyen.github.io/luat-y-te-dong-nam-a/
-- Bản xem thử (nhánh `staging`): https://luatyte.viengut.vn/staging/ — chỉ dùng nội bộ để duyệt trước khi cập nhật link chia sẻ.
+- Link chia sẻ (nhánh `main`): https://viengut-labs.github.io/luat-y-te/
+- Bản xem thử (nhánh `staging`): https://viengut-labs.github.io/luat-y-te/staging/ — chỉ dùng nội bộ để duyệt trước khi cập nhật link chia sẻ.
+- Kho mã: https://github.com/viengut-labs/luat-y-te
 - Tải về (CSV, JSON, bản HTML chạy offline): `…/tai-ve/<tên tệp>`. Ví dụ: `tai-ve/source_registry.csv`.
 
 ## Cấu trúc
@@ -22,11 +23,11 @@ Báo cáo tương tác của Viện Gút. Mốc khóa dữ liệu: 09/12/2026.
 ## Quy trình cập nhật: staging → chính thức
 
 ```
-sửa trên máy ──push──▶ nhánh staging ──▶ luatyte.viengut.vn/staging/   (xem thử)
+sửa trên máy ──push──▶ nhánh staging ──▶ /staging/   (xem thử)
                               │
                       Pull Request staging → main, duyệt
                               ▼
-                         nhánh main ──▶ luatyte.viengut.vn            (link chia sẻ)
+                         nhánh main ──▶ /            (link chia sẻ)
 ```
 
 Mỗi lần đẩy lên `main` hoặc `staging`, GitHub Actions dựng lại **cả hai** bản và đăng chung, nên bản này không ghi đè bản kia. Bản xem thử có dải chữ "BẢN THỬ NGHIỆM" ở đầu trang và tiêu đề tab bắt đầu bằng `[Staging]`.
@@ -52,7 +53,7 @@ Mỗi lần đẩy lên `main` hoặc `staging`, GitHub Actions dựng lại **c
    git commit -m "…"
    git push
    ```
-   Sau khoảng 1–2 phút, xem kết quả ở https://luatyte.viengut.vn/staging/. Gửi link này cho người cần góp ý.
+   Sau khoảng 1–2 phút, xem kết quả ở https://viengut-labs.github.io/luat-y-te/staging/. Gửi link này cho người cần góp ý.
 5. **Lên bản chính thức:**
    ```
    gh pr create --base main --head staging --fill
@@ -67,21 +68,21 @@ Mỗi lần đẩy lên `main` hoặc `staging`, GitHub Actions dựng lại **c
 
 Sửa gấp một lỗi nhỏ: có thể sửa thẳng trên `main`. Sau đó làm bước 6 để staging không bị lệch.
 
-## Tên miền luatyte.viengut.vn
+## (Tùy chọn) Gắn tên miền luatyte.viengut.vn
 
 1. **DNS:** tên miền viengut.vn quản lý tại P.A Vietnam. Thêm bản ghi:
 
    | Loại | Tên (Host) | Giá trị | TTL |
    |---|---|---|---|
-   | CNAME | `luatyte` | `scottienguyen.github.io` | 3600 |
+   | CNAME | `luatyte` | `viengut-labs.github.io` | 3600 |
 
 2. **GitHub:** sau khi bản ghi DNS có hiệu lực, chạy:
    ```
-   gh api -X PUT repos/scottienguyen/luat-y-te-dong-nam-a/pages -f cname=luatyte.viengut.vn
+   gh api -X PUT repos/viengut-labs/luat-y-te/pages -f cname=luatyte.viengut.vn
    ```
    Chờ GitHub cấp chứng chỉ HTTPS, thường vài phút đến vài giờ. Sau đó chạy:
    ```
-   gh api -X PUT repos/scottienguyen/luat-y-te-dong-nam-a/pages -F https_enforced=true
+   gh api -X PUT repos/viengut-labs/luat-y-te/pages -F https_enforced=true
    ```
 
 Website đang đặt `noindex`, nên không hiện trên Google; chỉ người có link mới xem được. Muốn cho công cụ tìm kiếm lập chỉ mục thì xóa dòng `robots` trong `research/build_site.py`.
