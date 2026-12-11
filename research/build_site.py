@@ -16,7 +16,8 @@ out = os.path.join(root, "_site")
 
 STAGING_FLAG = (
     '<div role="note" style="background:#1e293b;color:#fff;font:600 13px/1.4 system-ui,sans-serif;'
-    'text-align:center;padding:6px 16px">BẢN THỬ NGHIỆM (staging) — chưa phải bản chính thức.</div>'
+    'text-align:center;padding:6px 16px">BẢN THỬ NGHIỆM (staging) — chưa phải bản chính thức. '
+    '<a href="../" style="color:#fff;text-decoration:underline">Mở bản chính thức</a></div>'
 )
 
 SITE_HEAD = """<meta property="og:type" content="website">

@@ -2,8 +2,8 @@
 
 Báo cáo tương tác của Viện Gút. Mốc khóa dữ liệu: 09/12/2026.
 
-- Bản thử nghiệm (staging, nhánh `staging`): https://staging-luatyte.viengut.vn/ (tên miền riêng, chạy khi bản ghi DNS đã có). Trước đó dùng https://scottienguyen.github.io/luat-y-te-dong-nam-a/
-- Bản chính thức (nhánh `main`): sẽ dựng riêng, ví dụ luatyte.viengut.vn, khi báo cáo được duyệt.
+- Link chia sẻ (nhánh `main`): https://luatyte.viengut.vn/ — chạy khi đã có bản ghi DNS. Trước đó dùng https://scottienguyen.github.io/luat-y-te-dong-nam-a/
+- Bản xem thử (nhánh `staging`): https://luatyte.viengut.vn/staging/ — chỉ dùng nội bộ để duyệt trước khi cập nhật link chia sẻ.
 - Tải về (CSV, JSON, bản HTML chạy offline): `…/tai-ve/<tên tệp>`. Ví dụ: `tai-ve/source_registry.csv`.
 
 ## Cấu trúc
@@ -17,19 +17,19 @@ Báo cáo tương tác của Viện Gút. Mốc khóa dữ liệu: 09/12/2026.
 | `index.html` | Giao diện: CSS và JS viết thẳng trong tệp, không cần công cụ build. Viết theo định dạng Claude Artifact: không có thẻ `<html>`/`<head>`/`<body>`; `build_site.py` tự thêm các thẻ này. |
 | `DESIGN.md`, `.ui-pipeline/` | Hệ thiết kế và ghi chú các vòng thiết kế. |
 | `prompt.md` | Đề bài gốc: quy tắc nguồn và nhãn xác minh A/B/C/D. |
-| `.github/workflows/pages.yml` | Tự build và đăng bản staging mỗi lần đẩy (push) lên nhánh `staging`. |
+| `.github/workflows/pages.yml` | Tự build và đăng website mỗi lần đẩy (push) lên `main` hoặc `staging`. |
 
 ## Quy trình cập nhật: staging → chính thức
 
 ```
-sửa trên máy ──push──▶ nhánh staging ──▶ staging-luatyte.viengut.vn   (kiểm tra, góp ý)
+sửa trên máy ──push──▶ nhánh staging ──▶ luatyte.viengut.vn/staging/   (xem thử)
                               │
                       Pull Request staging → main, duyệt
                               ▼
-                         nhánh main   (bản đã duyệt; nơi đăng bản chính thức dựng sau)
+                         nhánh main ──▶ luatyte.viengut.vn            (link chia sẻ)
 ```
 
-Mỗi lần đẩy lên `staging`, GitHub Actions dựng lại website và đăng lên tên miền staging. Đẩy lên `main` không làm thay đổi website. Bản staging có dải chữ "BẢN THỬ NGHIỆM" ở đầu trang và tiêu đề tab bắt đầu bằng `[Staging]`.
+Mỗi lần đẩy lên `main` hoặc `staging`, GitHub Actions dựng lại **cả hai** bản và đăng chung, nên bản này không ghi đè bản kia. Bản xem thử có dải chữ "BẢN THỬ NGHIỆM" ở đầu trang và tiêu đề tab bắt đầu bằng `[Staging]`.
 
 1. **Chuyển sang nhánh staging và lấy bản mới nhất:**
    ```
@@ -52,12 +52,12 @@ Mỗi lần đẩy lên `staging`, GitHub Actions dựng lại website và đăn
    git commit -m "…"
    git push
    ```
-   Sau khoảng 1–2 phút, xem kết quả ở https://staging-luatyte.viengut.vn/. Gửi link này cho người cần góp ý.
+   Sau khoảng 1–2 phút, xem kết quả ở https://luatyte.viengut.vn/staging/. Gửi link này cho người cần góp ý.
 5. **Lên bản chính thức:**
    ```
    gh pr create --base main --head staging --fill
    ```
-   Kiểm tra lại, rồi bấm Merge trên GitHub. Hoặc chạy `gh pr merge --merge`. Nhánh `main` luôn giữ bản đã duyệt.
+   Kiểm tra lại, rồi bấm Merge trên GitHub. Hoặc chạy `gh pr merge --merge`. Link chia sẻ sẽ được cập nhật sau khoảng 1–2 phút.
 6. **Sau khi merge, đồng bộ staging với main:**
    ```
    git switch staging
@@ -67,17 +67,17 @@ Mỗi lần đẩy lên `staging`, GitHub Actions dựng lại website và đăn
 
 Sửa gấp một lỗi nhỏ: có thể sửa thẳng trên `main`. Sau đó làm bước 6 để staging không bị lệch.
 
-## Tên miền staging-luatyte.viengut.vn
+## Tên miền luatyte.viengut.vn
 
 1. **DNS:** tên miền viengut.vn quản lý tại P.A Vietnam. Thêm bản ghi:
 
    | Loại | Tên (Host) | Giá trị | TTL |
    |---|---|---|---|
-   | CNAME | `staging-luatyte` | `scottienguyen.github.io` | 3600 |
+   | CNAME | `luatyte` | `scottienguyen.github.io` | 3600 |
 
 2. **GitHub:** sau khi bản ghi DNS có hiệu lực, chạy:
    ```
-   gh api -X PUT repos/scottienguyen/luat-y-te-dong-nam-a/pages -f cname=staging-luatyte.viengut.vn
+   gh api -X PUT repos/scottienguyen/luat-y-te-dong-nam-a/pages -f cname=luatyte.viengut.vn
    ```
    Chờ GitHub cấp chứng chỉ HTTPS, thường vài phút đến vài giờ. Sau đó chạy:
    ```

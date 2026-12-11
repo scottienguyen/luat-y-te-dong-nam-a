@@ -1,13 +1,13 @@
-name: Deploy staging website
+name: Deploy website
 
-# This repo's GitHub Pages site is the STAGING site:
-#   branch staging -> https://staging-luatyte.viengut.vn/  (custom domain, once DNS is set)
-# Branch main holds the approved version; production hosting (e.g. luatyte.viengut.vn)
-# is set up separately when ready.
+# One GitHub Pages site (custom domain luatyte.viengut.vn once DNS is set):
+#   main    -> /          the shared link (no banner)
+#   staging -> /staging/  preview of unmerged changes (banner "BẢN THỬ NGHIỆM")
+# A push to either branch rebuilds both, so neither overwrites the other.
 
 on:
   push:
-    branches: [staging]
+    branches: [main, staging]
   workflow_dispatch:
 
 permissions:
@@ -23,23 +23,54 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: prod
+
+      - name: Does a staging branch exist?
+        id: stg
+        run: |
+          if git ls-remote --exit-code --heads "https://github.com/${{ github.repository }}" staging >/dev/null; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout staging
+        if: steps.stg.outputs.exists == 'true'
+        uses: actions/checkout@v4
         with:
           ref: staging
+          path: stg
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Build
+      - name: Build main
+        working-directory: prod
+        run: |
+          python research/build_data.py .
+          python research/make_standalone.py .
+          python research/build_site.py .
+
+      - name: Build staging
+        if: steps.stg.outputs.exists == 'true'
+        working-directory: stg
         run: |
           python research/build_data.py .
           python research/make_standalone.py .
           python research/build_site.py . --staging
 
+      - name: Combine
+        run: |
+          mkdir -p site
+          cp -r prod/_site/. site/
+          if [ -d stg/_site ]; then cp -r stg/_site site/staging; fi
+
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: site
 
   deploy:
     needs: build
